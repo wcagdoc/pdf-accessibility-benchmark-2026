@@ -1,0 +1,64 @@
+{
+  "title": "Public PDF Accessibility Benchmark 2026: Structural Tagging, 240-DPI Contrast (\"Fake-Green\"), ZUGFeRD Dual Conformance & ADA Title II Readiness",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-26",
+  "creators": [
+    {
+      "name": "Yang, Shuo",
+      "affiliation": "PREPFLORA LTD (WCAGDoc Research)",
+      "orcid": "0009-0006-5709-4716"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "PDF/UA-1",
+    "ISO 14289-1",
+    "PDF/A-3b",
+    "ISO 19005-3",
+    "WCAG 2.1",
+    "WCAG 1.4.3",
+    "veraPDF",
+    "Color Contrast",
+    "ZUGFeRD",
+    "Factur-X",
+    "EU BFSG",
+    "European Accessibility Act",
+    "RGAA 4.1.2",
+    "ADA Title II",
+    "Higher Education",
+    "STEM MathML",
+    "CIEDE2000",
+    "Document Accessibility Benchmark"
+  ],
+  "description": "<p>Zero-PII aggregate empirical dataset (254 rows across 3 UTF-8 CSV files) and zero-dependency Python 3 reproducibility suite accompanying three 2026 public PDF accessibility research reports (WD-RES-2026-01, WD-RES-2026-02, WD-RES-2026-03).</p><ul><li><strong>01_fake_green_pdf_audit_2026.csv (147 rows):</strong> SHA-256 deduplicated inventory of 3,022 unique public-web PDFs (67,154 unique pages, 737 public domains; 3,045 gross entries with 23 cross-wave duplicates removed and 0 synthetic documents). Documents 60.03% (1,814/3,022) untagged documents lacking /StructTreeRoot, 32.96% (850/2,579) Fake-Green contrast failures (passing ISO 14289-1 veraPDF while failing 240-DPI WCAG 1.4.3 contrast), 7-sector and 11-generator breakdowns, ISO 14289-1 clause distributions, 360 non-compiled safety-firewall dispositions, and standalone veraPDF 1.30.4 verification counts.</li><li><strong>02_eu_zugferd_bfsg_einvoice_2026.csv (36 rows):</strong> Empirical evaluation of 580 EU Finance/BFSG commercial PDFs (65.34% untagged; 49.80% Fake-Green gap) and 33 public ZUGFeRD/Factur-X e-invoices (78.79% untagged; 39.39% pre-remediation contrast failure), documenting pre-fix PDF/A-3b XMP compliance cannibalization (0/22 preserved) versus namespace-preserving dual PDF/A-3b + PDF/UA-1 remediation (10/10 core; 10/11 valid raw 3b in expanded 13-document matrix), German PAD banking fee tables, and French RGAA 4.1.2 CIEDE2000 color-shift verification (&le; 0.0049 &Delta;E vs. Sharma-Wu-Dalal reference).</li><li><strong>03_us_highered_ada_title_ii_2026.csv (71 rows):</strong> Higher-education, STEM, municipal, and design-tool benchmark across 422 academic PDFs (57.58% untagged; 50.82% Fake-Green gap), 24 compiled blind HigherEd STEM/LMS sub-cohorts (71/75 = 94.67% effective 4-gate pass), campus document archetypes (course syllabi, federal/municipal AcroForms, Canva, PowerPoint, Figma), native MathML, Common Data Set tables, LMS HTML5 fragment hygiene, RTL Arabic parity, and 7,391/7,391 CJK TrueType glyf character retention.</li></ul><p>All files contain aggregate metrics only (zero raw PDFs, zero URLs, zero personal data). Data and documentation are licensed under CC-BY-4.0; verification scripts under MIT. Automated checks cover machine-verifiable criteria only and do not replace human assistive-technology review or legal compliance assessment.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://wcagdoc.com/research/2026-pdf-accessibility-fake-green-report",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://wcagdoc.com/research/eu-zugferd-bfsg-einvoice-audit-2026",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://wcagdoc.com/research/us-higher-ed-ada-title-ii-pdf-benchmark",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://wcagdoc.com/about",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Dual-licensed release: data/*.csv and Markdown documentation under CC-BY-4.0 (LICENSE-DATA); scripts/recompute_benchmark_metrics.py under MIT (LICENSE-CODE). Conflict of Interest Disclosure: Shuo Yang is Managing Director of PREPFLORA LTD, operator of WCAGDoc Studio (wcagdoc.com), which served as one measurement/remediation instrument alongside open-source veraPDF 1.30.4. Contact: support@wcagdoc.com."
+}
