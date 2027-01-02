@@ -1,71 +1,49 @@
 cff-version: 1.2.0
-message: "If you use this benchmark dataset or verification script, please cite it using the metadata below."
+message: "If you use this benchmark dataset, paper, or verification code, please cite it using the metadata below."
 type: dataset
-title: "Public PDF Accessibility Benchmark 2026: Structural Tagging, 240-DPI Contrast (\"Fake-Green\"), ZUGFeRD Dual Conformance & ADA Title II Readiness"
-version: "1.0.0"
-date-released: "2026-12-26"
-doi: "10.5281/zenodo.25660457"
+title: "Public PDF Accessibility Benchmark v2.0.0: Fake-Green Rendered-Contrast Audit (3,022 Public PDFs), ZUGFeRD Dual Conformance & N=60 Public-Domain Reproducibility Pack"
+version: "2.0.0"
+date-released: "2027-01-02"
+doi: "10.5281/zenodo.25660456"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25894874"
+    description: "Zenodo Dataset v2.0.0 Version DOI"
+  - type: doi
+    value: "10.5281/zenodo.25894885"
+    description: "Accompanying 25-page Academic Paper Preprint DOI"
+  - type: doi
+    value: "10.5281/zenodo.25894887"
+    description: "Companion 24-page Industry, Policy & TCO Report DOI"
+  - type: doi
+    value: "10.6084/m9.figshare.35496040"
+    description: "Figshare Dataset Mirror DOI"
 authors:
   - family-names: "Yang"
     given-names: "Shuo"
-    affiliation: "PREPFLORA LTD (WCAGDoc Research)"
+    affiliation: "PREPFLORA LTD (London, United Kingdom)"
     orcid: "https://orcid.org/0009-0006-5709-4716"
     email: "support@wcagdoc.com"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/wcagdoc/pdf-accessibility-benchmark-2026"
 url: "https://wcagdoc.com/research/2026-pdf-accessibility-fake-green-report"
 abstract: >-
-  Zero-PII aggregate empirical dataset (254 rows across 3 CSV files) and zero-dependency Python 3
-  verification suite measuring structural tagging rates, 240-DPI WCAG 1.4.3 color contrast failures
-  among ISO 14289-1 (veraPDF) passing PDFs ("Fake-Green"), ZUGFeRD/Factur-X dual PDF/A-3b and
-  PDF/UA-1 conformance, and US higher-education ADA Title II readiness across 3,022 SHA-256
-  deduplicated public PDFs (67,154 unique pages across 737 public web domains).
+  Audit-hardened v2.0.0 open dataset, replication scripts, and N=60 copyright-free Public-Domain
+  Reproducibility Pack accompanying "The Fake-Green Compliance Gap: Rendered-Contrast Failure and
+  Dual-Standard Collision Across 3,022 Public PDFs" (DOI: 10.5281/zenodo.25894885). Across 3,022
+  SHA-256-unique public PDFs (737 domains; 2,564 deduplicated compiled; 2,105 contrast-assessed
+  vector PDFs), 46.91% (821/1,750; 95% cluster CI [40.31%, 54.71%]) of real-world open-web vector
+  PDFs fail 240-DPI WCAG 1.4.3 color contrast after passing 100% of veraPDF PDF/UA-1 checks—a 6.4x
+  test-suite blind spot relative to open-source validator suites (7.32%; 0.0% in veraPDF-corpus).
 keywords:
-  - "PDF/UA-1"
+  - "PDF accessibility"
   - "ISO 14289-1"
-  - "PDF/A-3b"
-  - "ISO 19005-3"
+  - "PDF/UA-1"
   - "WCAG 1.4.3"
-  - "veraPDF"
+  - "Fake-Green compliance gap"
   - "ZUGFeRD"
   - "Factur-X"
-  - "EU BFSG"
-  - "RGAA 4.1.2"
+  - "PDF/A-3b"
+  - "veraPDF"
   - "ADA Title II"
-  - "STEM MathML"
-  - "CIEDE2000"
-  - "Document Accessibility Benchmark"
-references:
-  - type: report
-    title: "2026 Global Empirical Study of 3,022 Public PDFs: Why 60% Have Zero Tags and 33% of veraPDF-Passing Files Fail WCAG Color Contrast"
-    authors:
-      - family-names: "Yang"
-        given-names: "Shuo"
-        affiliation: "PREPFLORA LTD (WCAGDoc Research)"
-        orcid: "https://orcid.org/0009-0006-5709-4716"
-    year: 2026
-    month: 12
-    number: "WD-RES-2026-01"
-    url: "https://wcagdoc.com/research/2026-pdf-accessibility-fake-green-report"
-  - type: report
-    title: "EU BFSG & ZUGFeRD / Factur-X Dual Compliance (PDF/A-3b + PDF/UA-1): Empirical Audit & Dual-Preservation Benchmarks"
-    authors:
-      - family-names: "Yang"
-        given-names: "Shuo"
-        affiliation: "PREPFLORA LTD (WCAGDoc Research)"
-        orcid: "https://orcid.org/0009-0006-5709-4716"
-    year: 2026
-    month: 12
-    number: "WD-RES-2026-02"
-    url: "https://wcagdoc.com/research/eu-zugferd-bfsg-einvoice-audit-2026"
-  - type: report
-    title: "Preparing for ADA Title II (April 2027): HigherEd Syllabi, STEM MathML, Canvas LMS HTML & Canva/Figma PDF Benchmarks"
-    authors:
-      - family-names: "Yang"
-        given-names: "Shuo"
-        affiliation: "PREPFLORA LTD (WCAGDoc Research)"
-        orcid: "https://orcid.org/0009-0006-5709-4716"
-    year: 2026
-    month: 12
-    number: "WD-RES-2026-03"
-    url: "https://wcagdoc.com/research/us-higher-ed-ada-title-ii-pdf-benchmark"
+  - "European Accessibility Act"

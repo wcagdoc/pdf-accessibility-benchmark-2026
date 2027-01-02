@@ -1,0 +1,748 @@
+{
+  "schema_version": "2027.1",
+  "title": "The State of Public PDF Accessibility & Remediation Economics (2027)",
+  "subtitle": "Empirical Benchmarks, Dual-Standard Compliance & Institutional TCO",
+  "publisher": "PREPFLORA LTD",
+  "author": "Shuo Yang",
+  "orcid": "0009-0006-5709-4716",
+  "status": "Published January 2027 (Companion Industry, Policy & TCO Report — Artifact 2).",
+  "published_date": "2027-01-02",
+  "data_through": "2027-01-02",
+  "zenodo_version": "zenodo_v2.0.0",
+  "zenodo_doi": "10.5281/zenodo.25660457",
+  "companion_arxiv_preprint": {
+    "title": "The Fake-Green Compliance Gap: Rendered-Contrast Failure and Dual-Standard Collision Across 3,022 Public PDFs",
+    "categories": ["cs.SE", "cs.HC", "cs.DL"],
+    "version": "2.0",
+    "reproducibility_pack": "N=60 copyright-free Public-Domain Reproducibility Pack (17 U.S.C. § 105 US Federal, § 5 UrhG German statutes, Apache-2.0 Mustangproject ZUGFeRD 2.x invoices)"
+  },
+  "urls": {
+    "report_markdown": "./state-of-pdf-a11y-2027.md",
+    "report_json": "./state-of-pdf-a11y-2027.json",
+    "llms_txt": "./llms.txt",
+    "zenodo": "https://doi.org/10.5281/zenodo.25660457"
+  },
+  "disclosure": {
+    "commercial_affiliation": "Author is founder and managing director of PREPFLORA LTD (London, UK), developer of the WCAGDoc reference compiler.",
+    "independent_oracles": ["veraPDF 1.30.4 (MPL-2.0/GPLv3+)", "W3C WCAG 2.1/2.2 SC 1.4.3 at 240 DPI (PDFium)", "SSIM visual fidelity"],
+    "matterhorn_1_1_split": {
+      "total_checkpoints": 31,
+      "total_failure_conditions": 136,
+      "machine_verifiable": 87,
+      "machine_verifiable_pct": 64.0,
+      "human_verifiable": 47,
+      "human_verifiable_pct": 34.6,
+      "untestable": 2,
+      "untestable_pct": 1.5
+    },
+    "human_subjects_in_study": false,
+    "synthetic_persona_data_included": false,
+    "sampling_design": "Stratified non-probability multi-wave diagnostic benchmark (v3-v8) strictly partitioned into Open-Web real-world PDFs vs. OSS validator/parser regression fixtures with B=2,000 domain-clustered bootstrap CIs (seed=2027)."
+  },
+  "chapters": [
+    {
+      "key": "sec1",
+      "label": "Section 1",
+      "title": "Executive Empirical Findings",
+      "figures": ["fig-1.1", "fig-1.2", "fig-1.3", "fig-1.4", "fig-1.5", "fig-1.6"]
+    },
+    {
+      "key": "sec2",
+      "label": "Section 2",
+      "title": "Global Regulatory Enforcement Calendar (2026-2028)",
+      "figures": []
+    },
+    {
+      "key": "sec3",
+      "label": "Section 3",
+      "title": "Six-Archetype Remediation Ecosystem Landscape",
+      "figures": []
+    },
+    {
+      "key": "sec4",
+      "label": "Section 4",
+      "title": "Four-Archetype Institutional All-In TCO Model & Parametric Sensitivity",
+      "figures": ["fig-4.1"]
+    },
+    {
+      "key": "sec5",
+      "label": "Section 5",
+      "title": "Practitioner 'What It Means' Playbooks",
+      "figures": []
+    }
+  ],
+  "figures": [
+    {
+      "id": "fig-1.1",
+      "chart_id": "open_web_vs_fixtures_blind_spot",
+      "label": "Fig. 1.1",
+      "section": "sec1",
+      "title": "46.91% of Open-Web vector PDFs fail WCAG 1.4.3 contrast after passing PDF/UA-1 — a 6.4x blind spot relative to OSS test suites (7.32%)",
+      "subtitle": "Post-structural-remediation Fake-Green rates with B=2,000 domain-clustered 95% CIs (seed=2027)"
+    },
+    {
+      "id": "fig-1.2",
+      "chart_id": "pretagged_vs_untagged_by_sector",
+      "label": "Fig. 1.2",
+      "section": "sec1",
+      "title": "Pre-tagging is necessary but insufficient — 41.37% of already-tagged Open-Web vector PDFs still fail contrast",
+      "subtitle": "Vector-assessed Fake-Green by sector and source /StructTreeRoot presence, with Government Simpson's Paradox note"
+    },
+    {
+      "id": "fig-1.3",
+      "chart_id": "page_count_cliff_and_timeout_censoring",
+      "label": "Fig. 1.3",
+      "section": "sec1",
+      "title": "Failure rates hit a 72.97% cliff on 51-100-page reports before >100p timeout survivorship sets in",
+      "subtitle": "Vector-assessed Fake-Green % and benchmark compilation timeout % across 6 page-length bins"
+    },
+    {
+      "id": "fig-1.4",
+      "chart_id": "metadata_verified_generators_v78",
+      "label": "Fig. 1.4",
+      "section": "sec1",
+      "title": "Metadata-verified design & slide exporters drive 65%-89% contrast failure, while rescue rates diverge sharply (57.6% vs. 100.0%)",
+      "subtitle": "Deduplicated v7+v8 vector-assessed PDFs by Producer/Creator metadata (n>=15 headline cohort; n<15 flagged exploratory)"
+    },
+    {
+      "id": "fig-1.5",
+      "chart_id": "lorenz_gini_and_contrast_surgery",
+      "label": "Fig. 1.5",
+      "section": "sec1",
+      "title": "Failing spans follow an extreme Pareto curve (Gini = 0.9210), and polar sRGB bisection removes 92.70% of patched spans (81.31% ITT)",
+      "subtitle": "Span concentration Lorenz curve, polar sRGB bisection surgery (CIEDE2000-audited), single-rater precision, firewall holds, N=60 benchmark, and IRS /TU semantic decay"
+    },
+    {
+      "id": "fig-1.6",
+      "chart_id": "matched_22_zugferd_dual_recovery",
+      "label": "Fig. 1.6",
+      "section": "sec1",
+      "title": "Matched ZUGFeRD / Factur-X audit recovers 20/20 (100%) valid PDF/UA-1 ∩ PDF/A-3b dual compliance with 21/21 bit-exact XML SHA-256",
+      "subtitle": "Paired McNemar ablation across N=22 matched invoices (20 valid raw PDF/A-3b: 12 EU + 8 wild V8_WLD*)"
+    },
+    {
+      "id": "fig-4.1",
+      "chart_id": "four_archetype_all_in_tco",
+      "label": "Fig. 4.1",
+      "section": "sec4",
+      "title": "Deterministic Track 1 compilation plus budgeted internal Track 2 QA compresses all-in Year-1 TCO by 1.4x-27.3x (2.4x-27.3x vs. standard desktop/managed workflows)",
+      "subtitle": "Four institutional archetypes grounded in public procurement rate cards and explicit internal QA labor hours"
+    }
+  ],
+  "chart_data": {
+    "corpus_funnel": {
+      "gross_downloads": 3045,
+      "unique_sha256_pdfs": 3022,
+      "unique_domains_manifest": 737,
+      "strictly_positive_pages_manifest": 67159,
+      "benchmarked_raw": 2939,
+      "compiled_raw": 2579,
+      "compiled_dedup": 2564,
+      "non_compiled_raw": 360,
+      "assessed_raw": 2117,
+      "assessed_dedup": 2105,
+      "open_web_compiled_dedup": 2119,
+      "open_web_assessed_dedup": 1750,
+      "fixtures_compiled_dedup": 445,
+      "fixtures_assessed_dedup": 355,
+      "fg_raw_clean": 848,
+      "fg_dedup_clean": 847,
+      "fg_open_web_dedup": 821,
+      "fg_fixtures_dedup": 26,
+      "verapdf_assertions_raw": 192317124,
+      "verapdf_assertions_dedup": 191932575,
+      "sampled_spans_raw": 10790604,
+      "sampled_spans_dedup": 10774698,
+      "compiled_pages_raw": 36410,
+      "compiled_pages_dedup": 36358,
+      "total_compute_hours_raw": 19.59,
+      "ssim_eq1_control": {
+        "n": 1553,
+        "fg": 581,
+        "fg_pct": 37.41
+      },
+      "ssim_lt1_group": {
+        "n": 552,
+        "fg": 266,
+        "fg_pct": 48.19
+      }
+    },
+    "open_web_vs_fixtures_blind_spot": {
+      "blind_spot_multiplier": 6.41,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 2027,
+      "cohorts": [
+        {
+          "key": "open_web_vector_fg",
+          "label": "Open-Web Real-World (Total)",
+          "compiled_dedup": 2119,
+          "assessed_dedup": 1750,
+          "fg": 821,
+          "est_pct": 46.91,
+          "ci_lo": 40.31,
+          "ci_hi": 54.71,
+          "domains": 632,
+          "all_compiled_lower_bound_pct": 38.74
+        },
+        {
+          "key": "open_web_broad_fg",
+          "label": "Open-Web Broad Multi-Sector Waves (v3-v6, v8)",
+          "compiled_dedup": 1116,
+          "assessed_dedup": 853,
+          "fg": 324,
+          "est_pct": 37.98,
+          "ci_lo": 23.58,
+          "ci_hi": 52.42,
+          "domains": 85,
+          "all_compiled_lower_bound_pct": 29.03
+        },
+        {
+          "key": "open_web_stress_v7_fg",
+          "label": "Open-Web Targeted Stress Wave (v7)",
+          "compiled_dedup": 1003,
+          "assessed_dedup": 897,
+          "fg": 497,
+          "est_pct": 55.41,
+          "ci_lo": 50.72,
+          "ci_hi": 59.84,
+          "domains": 561,
+          "all_compiled_lower_bound_pct": 49.55
+        },
+        {
+          "key": "fixtures_vector_fg",
+          "label": "OSS Validator/Parser Regression Fixtures",
+          "compiled_dedup": 445,
+          "assessed_dedup": 355,
+          "fg": 26,
+          "est_pct": 7.32,
+          "ci_lo": 2.63,
+          "ci_hi": 12.17,
+          "domains": 13,
+          "all_compiled_lower_bound_pct": 5.84,
+          "verapdf_corpus_fg_pct": 0.0
+        },
+        {
+          "key": "all_dedup_vector_fg",
+          "label": "Pooled Deduplicated Corpus (All Waves)",
+          "compiled_dedup": 2564,
+          "assessed_dedup": 2105,
+          "fg": 847,
+          "est_pct": 40.24,
+          "ci_lo": 33.18,
+          "ci_hi": 48.66,
+          "domains": 643,
+          "all_compiled_lower_bound_pct": 33.03
+        }
+      ],
+      "waves": [
+        {"wave": "v3_wild", "compiled_dedup": 231, "assessed_dedup": 203, "unassessed": 28, "open_web_assessed": 36, "fixture_assessed": 167, "fg_all": 18, "fg_all_pct": 8.87, "fg_web": 13, "fg_web_pct": 36.11, "cluster_ci": [0.36, 28.57], "domains": 8},
+        {"wave": "v4_blind", "compiled_dedup": 422, "assessed_dedup": 370, "unassessed": 52, "open_web_assessed": 295, "fixture_assessed": 75, "fg_all": 141, "fg_all_pct": 38.11, "fg_web": 136, "fg_web_pct": 46.1, "cluster_ci": [8.42, 69.93], "domains": 9},
+        {"wave": "v5_holdout", "compiled_dedup": 51, "assessed_dedup": 44, "unassessed": 7, "open_web_assessed": 40, "fixture_assessed": 4, "fg_all": 18, "fg_all_pct": 40.91, "fg_web": 17, "fg_web_pct": 42.5, "cluster_ci": [15.38, 64.29], "domains": 8},
+        {"wave": "v6_customer", "compiled_dedup": 342, "assessed_dedup": 221, "unassessed": 121, "open_web_assessed": 221, "fixture_assessed": 0, "fg_all": 77, "fg_all_pct": 34.84, "fg_web": 77, "fg_web_pct": 34.84, "cluster_ci": [20.69, 50.0], "domains": 23},
+        {"wave": "v7_core", "compiled_dedup": 960, "assessed_dedup": 849, "unassessed": 111, "open_web_assessed": 764, "fixture_assessed": 85, "fg_all": 421, "fg_all_pct": 49.59, "fg_web": 410, "fg_web_pct": 53.66, "cluster_ci": [43.46, 55.58], "domains": 484},
+        {"wave": "v7_giant", "compiled_dedup": 142, "assessed_dedup": 134, "unassessed": 8, "open_web_assessed": 133, "fixture_assessed": 1, "fg_all": 88, "fg_all_pct": 65.67, "fg_web": 87, "fg_web_pct": 65.41, "cluster_ci": [56.64, 75.83], "domains": 107},
+        {"wave": "v8_core", "compiled_dedup": 416, "assessed_dedup": 284, "unassessed": 132, "open_web_assessed": 261, "fixture_assessed": 23, "fg_all": 84, "fg_all_pct": 29.58, "fg_web": 81, "fg_web_pct": 31.03, "cluster_ci": [22.13, 38.57], "domains": 56}
+      ]
+    },
+    "pretagged_vs_untagged_by_sector": {
+      "open_web_summary": {
+        "pt_fg": 302,
+        "pt_n": 730,
+        "pt_pct": 41.37,
+        "unt_fg": 519,
+        "unt_n": 1020,
+        "unt_pct": 50.88,
+        "diff_pp": -9.51,
+        "diff_pp_cluster_ci": [-20.96, 0.7],
+        "cluster_or": 0.68,
+        "cluster_or_ci": [0.43, 1.03],
+        "doc_level_fisher_or": 0.681,
+        "doc_level_fisher_p": 1.01e-4,
+        "sector_cmh_or": 0.656,
+        "sector_cmh_p": 7.15e-5,
+        "domains": 632
+      },
+      "pooled_summary": {
+        "pt_fg": 313,
+        "pt_n": 923,
+        "pt_pct": 33.91,
+        "unt_fg": 534,
+        "unt_n": 1182,
+        "unt_pct": 45.18,
+        "diff_pp": -11.27,
+        "diff_pp_cluster_ci": [-22.49, 0.51],
+        "cluster_or": 0.62,
+        "cluster_or_ci": [0.39, 1.02],
+        "domains": 643
+      },
+      "government_simpsons_paradox_note": {
+        "apparent_sector_or": 4.491,
+        "apparent_sector_p": 0.001271,
+        "confounder": "56 monochrome untagged gesetze-im-internet.de German statutory text dumps (0/56 = 0.0% FG) pooled with full-color UK NHS/Council, French RGAA, and US/CA agency reports (after moving 23 monochrome ASCII IETF RFCs to Academic_STEM_Standards).",
+        "within_subgenre_cmh_or": 0.885,
+        "within_subgenre_cmh_p": 0.835
+      },
+      "sectors": [
+        {"sector": "Design_Marketing_Brochures", "n_assessed": 311, "fg": 226, "fg_pct": 72.67, "cluster_ci": [65.63, 80.94], "domains": 216, "pt_fg": 101, "pt_n": 151, "pt_pct": 66.89, "unt_fg": 125, "unt_n": 160, "unt_pct": 78.12, "or": 0.566, "fisher_p": 0.030538, "holm_p": 0.15269},
+        {"sector": "Finance_Commerce_EAA", "n_assessed": 392, "fg": 230, "fg_pct": 58.67, "cluster_ci": [42.02, 73.06], "domains": 101, "pt_fg": 56, "pt_n": 141, "pt_pct": 39.72, "unt_fg": 174, "unt_n": 251, "unt_pct": 69.32, "or": 0.292, "fisher_p": 2.001e-8, "holm_p": 1.4007e-7},
+        {"sector": "Academic_STEM_Standards", "n_assessed": 153, "fg": 80, "fg_pct": 52.29, "cluster_ci": [17.92, 82.43], "domains": 5, "pt_fg": 10, "pt_n": 22, "pt_pct": 45.45, "unt_fg": 70, "unt_n": 131, "unt_pct": 53.44, "or": 0.726, "fisher_p": 0.500194, "holm_p": 1.0},
+        {"sector": "HigherEd_ADA_Public", "n_assessed": 268, "fg": 126, "fg_pct": 47.01, "cluster_ci": [38.7, 54.96], "domains": 174, "pt_fg": 62, "pt_n": 140, "pt_pct": 44.29, "unt_fg": 64, "unt_n": 128, "unt_pct": 50.0, "or": 0.795, "fisher_p": 0.391622, "holm_p": 1.0},
+        {"sector": "General_Web_Archival_I18n", "n_assessed": 289, "fg": 92, "fg_pct": 31.83, "cluster_ci": [26.0, 45.22], "domains": 48, "pt_fg": 32, "pt_n": 110, "pt_pct": 29.09, "unt_fg": 60, "unt_n": 179, "unt_pct": 33.52, "or": 0.814, "fisher_p": 0.515695, "holm_p": 1.0},
+        {"sector": "Forms_Tables_Enterprise", "n_assessed": 175, "fg": 42, "fg_pct": 24.0, "cluster_ci": [14.29, 38.24], "domains": 86, "pt_fg": 24, "pt_n": 105, "pt_pct": 22.86, "unt_fg": 18, "unt_n": 70, "unt_pct": 25.71, "or": 0.856, "fisher_p": 0.719248, "holm_p": 1.0},
+        {"sector": "Government_Municipal_Legal", "n_assessed": 162, "fg": 25, "fg_pct": 15.43, "cluster_ci": [6.47, 31.0], "domains": 22, "pt_fg": 17, "pt_n": 61, "pt_pct": 27.87, "unt_fg": 8, "unt_n": 101, "unt_pct": 7.92, "or": 4.491, "fisher_p": 0.001271, "holm_p": 0.007626, "simpsons_paradox_flagged": true},
+        {"sector": "Validator_Parser_Fixtures", "n_assessed": 355, "fg": 26, "fg_pct": 7.32, "cluster_ci": [2.63, 12.17], "domains": 13, "pt_fg": 11, "pt_n": 193, "pt_pct": 5.7, "unt_fg": 15, "unt_n": 162, "unt_pct": 9.26, "or": 0.592, "fisher_p": 0.223792, "holm_p": null}
+      ]
+    },
+    "page_count_cliff_and_timeout_censoring": [
+      {"bin": "1-5p", "bench_n": 1679, "timeout_n": 1, "timeout_pct": 0.06, "assessed_n": 1157, "fg_all": 274, "fg_all_pct": 23.68, "open_web_n": 818, "fg_web": 255, "fg_web_pct": 31.17, "pt_pct": 19.38, "unt_pct": 27.54},
+      {"bin": "6-20p", "bench_n": 724, "timeout_n": 5, "timeout_pct": 0.69, "assessed_n": 549, "fg_all": 316, "fg_all_pct": 57.56, "open_web_n": 537, "fg_web": 311, "fg_web_pct": 57.91, "pt_pct": 49.51, "unt_pct": 62.32},
+      {"bin": "21-50p", "bench_n": 317, "timeout_n": 7, "timeout_pct": 2.21, "assessed_n": 265, "fg_all": 169, "fg_all_pct": 63.77, "open_web_n": 262, "fg_web": 168, "fg_web_pct": 64.12, "pt_pct": 57.41, "unt_pct": 68.15},
+      {"bin": "51-100p", "bench_n": 85, "timeout_n": 1, "timeout_pct": 1.18, "assessed_n": 74, "fg_all": 54, "fg_all_pct": 72.97, "open_web_n": 74, "fg_web": 54, "fg_web_pct": 72.97, "pt_pct": 77.42, "unt_pct": 69.77},
+      {"bin": "101-200p", "bench_n": 58, "timeout_n": 7, "timeout_pct": 12.07, "assessed_n": 45, "fg_all": 28, "fg_all_pct": 62.22, "open_web_n": 44, "fg_web": 27, "fg_web_pct": 61.36, "pt_pct": 64.0, "unt_pct": 60.0},
+      {"bin": ">200p", "bench_n": 38, "timeout_n": 15, "timeout_pct": 39.47, "assessed_n": 15, "fg_all": 6, "fg_all_pct": 40.0, "open_web_n": 15, "fg_web": 6, "fg_web_pct": 40.0, "pt_pct": 50.0, "unt_pct": 28.57}
+    ],
+    "metadata_verified_generators_v78": {
+      "headline_min_n": 15,
+      "confounding_note": "Rates reflect visual-genre confounding (graphic-dense marketing decks vs. monochrome text memos) rather than pure tool causality.",
+      "headline_generators": [
+        {"generator": "Adobe Illustrator", "n_assessed": 38, "fg": 34, "fg_pct": 89.47, "fg_wilson_ci": [75.87, 95.83], "rescue_eval_n": 33, "rescued_n": 19, "rescue_pct": 57.58},
+        {"generator": "PowerPoint/Slides", "n_assessed": 29, "fg": 25, "fg_pct": 86.21, "fg_wilson_ci": [69.44, 94.5], "rescue_eval_n": 25, "rescued_n": 17, "rescue_pct": 68.0},
+        {"generator": "Adobe InDesign", "n_assessed": 272, "fg": 182, "fg_pct": 66.91, "fg_wilson_ci": [61.12, 72.23], "rescue_eval_n": 179, "rescued_n": 120, "rescue_pct": 67.04},
+        {"generator": "Canva", "n_assessed": 63, "fg": 41, "fg_pct": 65.08, "fg_wilson_ci": [52.75, 75.67], "rescue_eval_n": 41, "rescued_n": 36, "rescue_pct": 87.8},
+        {"generator": "Chromium/HTML-to-PDF", "n_assessed": 29, "fg": 13, "fg_pct": 44.83, "fg_wilson_ci": [28.41, 62.45], "rescue_eval_n": 13, "rescued_n": 13, "rescue_pct": 100.0},
+        {"generator": "Other/Unknown", "n_assessed": 299, "fg": 134, "fg_pct": 44.82, "fg_wilson_ci": [39.28, 50.48], "rescue_eval_n": 132, "rescued_n": 105, "rescue_pct": 79.55},
+        {"generator": "LaTeX/TeX", "n_assessed": 129, "fg": 56, "fg_pct": 43.41, "fg_wilson_ci": [35.17, 52.03], "rescue_eval_n": 56, "rescued_n": 50, "rescue_pct": 89.29},
+        {"generator": "Adobe Acrobat/PDF Lib", "n_assessed": 84, "fg": 27, "fg_pct": 32.14, "fg_wilson_ci": [23.13, 42.72], "rescue_eval_n": 24, "rescued_n": 17, "rescue_pct": 70.83},
+        {"generator": "Excel/Spreadsheets", "n_assessed": 17, "fg": 5, "fg_pct": 29.41, "fg_wilson_ci": [13.28, 53.13], "rescue_eval_n": 5, "rescued_n": 5, "rescue_pct": 100.0},
+        {"generator": "Programmatic SDK", "n_assessed": 16, "fg": 4, "fg_pct": 25.0, "fg_wilson_ci": [10.18, 49.5], "rescue_eval_n": 4, "rescued_n": 3, "rescue_pct": 75.0},
+        {"generator": "Word/Office", "n_assessed": 277, "fg": 65, "fg_pct": 23.47, "fg_wilson_ci": [18.86, 28.8], "rescue_eval_n": 65, "rescued_n": 54, "rescue_pct": 83.08}
+      ],
+      "exploratory_lt15_excluded_from_headlines": [
+        {"generator": "Figma", "n_assessed": 7, "fg": 6, "fg_pct": 85.71, "fg_wilson_ci": [48.69, 97.43], "rescue_eval_n": 6, "rescued_n": 1, "rescue_pct": 16.67, "exploratory_lt15": true},
+        {"generator": "Ghostscript/Cairo/Quartz", "n_assessed": 7, "fg": 1, "fg_pct": 14.29, "fg_wilson_ci": [2.57, 51.31], "rescue_eval_n": 1, "rescued_n": 1, "rescue_pct": 100.0, "exploratory_lt15": true}
+      ]
+    },
+    "lorenz_gini_and_contrast_surgery": {
+      "gini_failed_spans_dedup_assessed": 0.921,
+      "lorenz_curve": [
+        {"top_doc_pct": 0.5, "cum_failed_span_pct": 32.63},
+        {"top_doc_pct": 1.0, "cum_failed_span_pct": 43.96},
+        {"top_doc_pct": 2.0, "cum_failed_span_pct": 56.77},
+        {"top_doc_pct": 5.0, "cum_failed_span_pct": 75.54},
+        {"top_doc_pct": 10.0, "cum_failed_span_pct": 87.79},
+        {"top_doc_pct": 15.0, "cum_failed_span_pct": 93.5},
+        {"top_doc_pct": 20.0, "cum_failed_span_pct": 96.41},
+        {"top_doc_pct": 30.0, "cum_failed_span_pct": 99.31},
+        {"top_doc_pct": 40.0, "cum_failed_span_pct": 100.0},
+        {"top_doc_pct": 100.0, "cum_failed_span_pct": 100.0}
+      ],
+      "contrast_surgery": {
+        "algorithm": "1D polar sRGB bisection toward clamped target tau_eff, post-hoc CIEDE2000 audited, with inline color save/restore (ISO 32000-1 §8.2)",
+        "patched_n": 843,
+        "patched_rescued": 680,
+        "patched_rescued_pct": 80.66,
+        "patched_unrescued": 163,
+        "patched_unrescued_le105": 95,
+        "patched_unrescued_le105_pct": 58.28,
+        "patched_spans_before": 180718,
+        "patched_spans_after": 13197,
+        "patched_span_reduction_pct": 92.7,
+        "itt_n": 854,
+        "itt_rescued": 680,
+        "itt_rescued_pct": 79.63,
+        "itt_spans_before": 206028,
+        "itt_spans_after": 38507,
+        "itt_span_reduction_pct": 81.31,
+        "structural_regressions_g1_g3": 0,
+        "gate4_tile_ssim_regressions": 1,
+        "gate4_tile_ssim_regression_id": "V7_FRM128",
+        "structural_regression_eval_n": 843,
+        "median_delta_ssim": 0.0,
+        "p05_delta_ssim": -0.00016,
+        "p01_delta_ssim": -0.00079,
+        "worst_delta_ssim": -0.00349,
+        "post_surgery_min_ssim_pre_passing": 0.9605,
+        "post_surgery_min_ssim_all": 0.8087
+      },
+      "action3_calibration": {
+        "design": "Single-rater unblinded sighted visual inspection of 240-DPI raw hotspot crops at exact bbox_topdown",
+        "sample_target": 60,
+        "inspected_n": 53,
+        "precision_above_105_pct": 100.0,
+        "precision_above_105_fraction": "43/43",
+        "precision_at_100_pct": 0.0,
+        "precision_at_100_fraction": "0/10",
+        "corpus_weighted_precision_n53_pct": 85.87,
+        "conservative_sensitivity_n55_pct": 85.25,
+        "adjusted_open_web_fg_n53_pct": 40.3,
+        "adjusted_open_web_fg_n55_pct": 40.0,
+        "adjusted_pooled_fg_n53_pct": 34.6,
+        "effective_visible_rescue_n53_pct": 84.0,
+        "effective_visible_rescue_n55_pct": 84.7
+      },
+      "clause_7_21_inversion": {
+        "raw_pd60_failing_docs": 59,
+        "raw_pd60_rule_doc_hits": 387,
+        "raw_pd60_clauses_6_2_7_1_pct": 60.47,
+        "raw_pd60_clause_7_21_pct": 12.66,
+        "raw_pd60_clauses_7_2_7_20_pct": 26.87,
+        "post_tagging_residual_hits": 124,
+        "post_tagging_clause_7_21_pct": 78.23,
+        "post_tagging_clauses_6_2_7_1_pct": 17.74,
+        "post_tagging_clauses_7_2_7_20_pct": 4.03,
+        "inversion_multiplier": 6.18
+      },
+      "action4_pd60_benchmark": {
+        "n_public_domain": 60,
+        "contrast_assessed_raw_and_compiled": 58,
+        "contrast_assessed_chromium_reflow": 50,
+        "systems": [
+          {"pipeline": "0_raw_unremediated", "ua1_pass": 1, "g2_pass_assessed": 47, "g2_assessed_n": 58, "joint_g1_g2_strict60": 0, "ssim_ge_096": 60, "zugferd_dual_10": 0},
+          {"pipeline": "1_chromium_html_reflow_control", "ua1_pass": 0, "g2_pass_assessed": 44, "g2_assessed_n": 50, "joint_g1_g2_strict60": 0, "median_ssim": 0.1663, "ssim_ge_096": 0, "zugferd_dual_10": 0},
+          {"pipeline": "2_structural_only_no_surgery", "ua1_pass": 60, "g2_pass_assessed": 47, "g2_assessed_n": 58, "joint_g1_g2_strict60": 47, "ssim_ge_096": 60, "zugferd_dual_10": 10},
+          {"pipeline": "3_full_4gate_compiler", "ua1_pass": 60, "g2_pass_assessed": 57, "g2_assessed_n": 58, "joint_g1_g2_strict60": 57, "median_ssim": 1.0, "ssim_ge_096": 59, "zugferd_dual_10": 10, "zugferd_xml_bit_exact_of_present": "9/9 (V8_EU008 has 0 raw XML)"}
+        ],
+        "mcnemar_structural_vs_4gate_p": 0.001953125
+      },
+      "firewall_disentanglement": {
+        "benchmarked_total": 2939,
+        "non_compiled_total": 360,
+        "intentional_fail_closed_holds": 317,
+        "intentional_holds_pct_of_non_compiled": 88.06,
+        "pades_signature_holds": 170,
+        "http_422_owner_locked_holds": 58,
+        "policy_complexity_and_lock_holds": 89,
+        "decompression_bombs_triggered": 0,
+        "timeouts": 37,
+        "true_crashes": 6,
+        "true_crash_rate_pct": 0.2,
+        "opt_in_consent_evaluated": 218,
+        "opt_in_consent_compiled": 192,
+        "opt_in_consent_4of4_pass": 175,
+        "opt_in_consent_4of4_pass_pct": 91.15
+      },
+      "irs_tu_semantic_decay": [
+        {"form": "IRS Form W-9", "correct": 21, "total_widgets": 23, "deterministic_tu_accuracy_pct": 91.3, "wilson_95_ci": [73.2, 97.58]},
+        {"form": "IRS Form W-4", "correct": 33, "total_widgets": 48, "deterministic_tu_accuracy_pct": 68.8, "wilson_95_ci": [54.67, 80.05]},
+        {"form": "IRS Form 8821", "correct": 27, "total_widgets": 45, "deterministic_tu_accuracy_pct": 60.0, "wilson_95_ci": [45.45, 72.98]}
+      ]
+    },
+    "matched_22_zugferd_dual_recovery": {
+      "total_matched_invoices": 22,
+      "valid_raw_pdfa_3b_n": 20,
+      "upstream_invalid_raw_3b_ids": ["V8_EU005", "V8_EU013"],
+      "eu_valid_raw_3b_n": 12,
+      "wild_wld_valid_raw_3b_n": 8,
+      "prefixed_e29_dual_pass": 0,
+      "prefixed_e29_dual_pass_pct": 0.0,
+      "post_e210_rev1_ua1_pass_all22": 22,
+      "post_e210_rev1_3b_pass_all22": 20,
+      "post_e210_rev1_dual_pass_valid_raw": 20,
+      "post_e210_rev1_dual_pass_valid_raw_pct": 100.0,
+      "post_e210_rev1_dual_pass_eu_valid": 12,
+      "post_e210_rev1_dual_pass_wild_valid": 8,
+      "raw_with_xml_n": 21,
+      "xml_bit_exact_of_present": 21,
+      "xml_bit_exact_pct_of_present": 100.0,
+      "mcnemar_b_0to1": 20,
+      "mcnemar_c_1to0": 0,
+      "mcnemar_exact_p": 1.9073486328125e-06
+    }
+  },
+  "regulatory_calendar": [
+    {
+      "jurisdiction": "United States (Federal — DOJ)",
+      "statute": "ADA Title II (28 CFR Part 35, Subpart H)",
+      "citations": ["89 FR 31320 (Apr 24, 2024)", "91 FR 20902 / FR Doc. 2026-07663 (Apr 20, 2026 IFR)"],
+      "deadlines": [
+        {"tier": "Entities >=50,000 population & public universities", "date": "2027-04-26"},
+        {"tier": "Entities <50,000 population & special districts", "date": "2028-04-26"}
+      ],
+      "standard": "WCAG 2.1 Level AA",
+      "pdf_exemption_rule": "28 CFR § 35.201(b): preexisting PDFs exempt ONLY if not currently used to apply for, gain access to, or participate in services/programs.",
+      "burden_clause": "28 CFR § 35.204 (undue financial and administrative burdens)"
+    },
+    {
+      "jurisdiction": "United States (Federal — HHS OCR)",
+      "statute": "Section 504 (45 CFR Part 84)",
+      "citations": ["89 FR 40066 (May 9, 2024)", "91 FR 25496 (eff. May 7, 2026; pub. May 11, 2026 IFR)"],
+      "deadlines": [
+        {"tier": "Recipients >=15 employees", "date": "2027-05-11"},
+        {"tier": "Recipients <15 employees", "date": "2028-05-10"}
+      ],
+      "standard": "WCAG 2.1 Level AA",
+      "pdf_exemption_rule": "45 CFR § 84.85(b): active patient intake forms, IRS 501(r) charity care docs, formularies, and benefit summaries remain non-exempt.",
+      "burden_clause": "45 CFR § 84.84(a)-(b)"
+    },
+    {
+      "jurisdiction": "United States (New York State)",
+      "statute": "NY State Technology Law § 103-d; Executive Law § 170-f; NYS-P08-005",
+      "citations": ["NY State Tech. Law § 103-d", "NY Exec. Law § 170-f", "NYS-P08-005"],
+      "deadlines": [
+        {"tier": "State agencies & contractors", "date": "2027-01-01"}
+      ],
+      "standard": "WCAG 2.2 Level AA",
+      "pdf_exemption_rule": "Applies to state websites and linked documents created or modified in form/function.",
+      "burden_clause": "Annual public written impediment & remediation-timeline reporting"
+    },
+    {
+      "jurisdiction": "European Union",
+      "statute": "European Accessibility Act (EAA) & Web Accessibility Directive (WAD)",
+      "citations": ["Directive (EU) 2019/882 (EAA)", "Directive (EU) 2016/2102 (WAD)", "EN 301 549 v3.2.1 (Mar 2021)", "EN 301 549 v4.1.1 (pub. Sept 2, 2026)"],
+      "deadlines": [
+        {"tier": "WAD public sector bodies", "date": "2021-06-23 (active)"},
+        {"tier": "EAA private/consumer services & products", "date": "2025-06-28 (active)"},
+        {"tier": "EN 301 549 v4.1.1 publication (pending OJEU citation)", "date": "2026-09-02"}
+      ],
+      "standard": "EN 301 549 v3.2.1 active OJEU baseline (WCAG 2.1 AA); v4.1.1 (WCAG 2.2 AA + Annex ZB) published Sept 2, 2026, pending OJEU citation",
+      "pdf_exemption_rule": "EN 301 549 Clause 10 governs non-web electronic documents (PDFs, Office files, invoices, contracts).",
+      "burden_clause": "WAD Art. 5 & EAA Art. 14 / Annex VI (lack of priority, time, or knowledge explicitly inadmissible)"
+    },
+    {
+      "jurisdiction": "Germany",
+      "statute": "BFSG & B2B E-Rechnungspflicht",
+      "citations": ["BGBl. 2021 I S. 2970 (BFSG § 17, § 37)", "BGBl. 2024 I Nr. 108 (§ 14 UStG)"],
+      "deadlines": [
+        {"tier": "BFSG active (fines up to €100,000, MLBF)", "date": "2025-06-28"},
+        {"tier": "B2B E-Rechnung issue (>€800k prior-yr turnover)", "date": "2027-01-01"},
+        {"tier": "B2B E-Rechnung issue (all B2B)", "date": "2028-01-01"}
+      ],
+      "standard": "EN 301 549 / PDF/UA + EN 16931 (XRechnung or ZUGFeRD/Factur-X PDF/A-3b)",
+      "pdf_exemption_rule": "Plain PDFs cease to qualify as valid domestic B2B e-invoices for >€800k issuers on Jan 1, 2027.",
+      "burden_clause": "§ 17 BFSG + micro-enterprise service exemption (<10 staff and <=€2M turnover)"
+    },
+    {
+      "jurisdiction": "France",
+      "statute": "Loi n° 2005-102 Art. 47; RGAA 4.1.2; Factur-X Mandate",
+      "citations": ["Ordonnance n° 2023-859", "RGAA 4.1.2 Criterion 13.3", "Tribunal judiciaire de Caen (Ordonnance de référé, Jun 4, 2026 — apiDV et Droit Pluriel c/ Carrefour France, €500/day astreinte)", "ARCOM Décision n° 2026-358 (Jun 24, 2026 — DGFiP PDFs)"],
+      "deadlines": [
+        {"tier": "RGAA / ARCOM sanctions (up to €50k/6 mos)", "date": "active"},
+        {"tier": "Factur-X Wave 1 (receive all; issue Large/ETI)", "date": "2026-09-01"},
+        {"tier": "Factur-X Wave 2 (issue SMEs/micro)", "date": "2027-09-01"}
+      ],
+      "standard": "RGAA 4.1.2 (WCAG 2.1 AA) + EN 16931 / Factur-X",
+      "pdf_exemption_rule": "RGAA Criterion 13.3 audits downloadable PDFs; French courts enforce obligation de résultat (Carrefour ~71% partial score rejected).",
+      "burden_clause": "Narrow charge disproportionnée under Art. 47 with mandatory accessible alternative"
+    },
+    {
+      "jurisdiction": "United Kingdom",
+      "statute": "PSBAR 2018 (SI 2018/952)",
+      "citations": ["SI 2018/952 Reg. 7", "GDS 2022-2024 Monitoring Report (Dec 17, 2024)"],
+      "deadlines": [
+        {"tier": "WCAG 2.2 AA GDS monitoring benchmark", "date": "2024-10-01 (active)"}
+      ],
+      "standard": "WCAG 2.2 Level AA",
+      "pdf_exemption_rule": "Covers public PDFs published on/after Sept 23, 2018 or required for active administrative processes regardless of date.",
+      "burden_clause": "SI 2018/952 Regulation 7 documented Disproportionate Burden Assessment (DBA)"
+    },
+    {
+      "jurisdiction": "Canada",
+      "statute": "Accessible Canada Regulations ICT Amendments & Ontario AODA",
+      "citations": ["SOR/2025-255 (Dec 2025)", "Ontario O. Reg. 191/11 (AODA IASR)"],
+      "deadlines": [
+        {"tier": "Ontario AODA (public & >=50-emp. orgs)", "date": "active"},
+        {"tier": "Federal ACA ICT phased compliance", "date": "2027-12 to 2028"}
+      ],
+      "standard": "Federal: CAN/ASC-EN 301 549; Ontario: WCAG 2.0 AA",
+      "pdf_exemption_rule": "SOR/2025-255 brings federally regulated web pages, apps, and digital documents under statutory AMPs.",
+      "burden_clause": "Statutory undue hardship / accessibility plan reporting"
+    }
+  ],
+  "ecosystem_landscape": [
+    {
+      "archetype_id": 1,
+      "name": "Manual Desktop Tagging & Authoring Suites",
+      "exemplars": ["Adobe Acrobat Pro", "CommonLook PDF (Allyant)", "axes4 (axesPDF, axesWord)"],
+      "pdf_ua_1": "High (with skilled operator)",
+      "pdf_ua_2": "Strong (axesPDF 2.5+, CommonLook roadmap)",
+      "pdf_a_3b_zugferd_xml": "Manual / not pipelined",
+      "strengths": "Gold standard for intricate manual tag surgery, AcroForm/JS authoring, legal redaction, PKI signatures, and Windows Word-to-PDF/UA authoring.",
+      "trade_offs": "High human labor (5-15 min/pg), Windows lock-in on CommonLook/axesPDF, Acrobat's built-in checker does not cover all 87 machine-checkable Matterhorn 1.1 rules and discards tags on source re-export."
+    },
+    {
+      "archetype_id": 2,
+      "name": "Cloud Visual Remediation SaaS & Managed Human Bureaus",
+      "exemplars": ["Equidox", "Continual Engine (PREP)", "Allyant Managed Services", "AbleDocs"],
+      "pdf_ua_1": "Strong (bureaus cover Track 1 + Track 2)",
+      "pdf_ua_2": "Evolving",
+      "pdf_a_3b_zugferd_xml": "No native pipeline",
+      "strengths": "Optimal when institutions lack internal Track 2 QA staff (handwritten scans, STEM equations in PREP, turnkey human-attested regulatory forms).",
+      "trade_offs": "Linear per-page pricing ($1.25-$60.50/pg) breaks on 10k-100k+ backlogs; 3-20 business-day turnarounds; concurrent-seat rationing; persistent cloud storage complicates FERPA/MAR/HIPAA."
+    },
+    {
+      "archetype_id": 3,
+      "name": "Enterprise Web Governance Scanners & LMS LTI Add-Ons",
+      "exemplars": ["Siteimprove", "Silktide", "Anthology Ally", "YuJa Panorama", "DocAccess"],
+      "pdf_ua_1": "Partial / probabilistic (HTML wrappers leave binary PDFs untagged)",
+      "pdf_ua_2": "No",
+      "pdf_a_3b_zugferd_xml": "No",
+      "strengths": "Essential for continuous whole-site HTML/DOM monitoring (Siteimprove/Silktide) and in-LMS student alternative formats (audio, ePub, BeeLine, Braille).",
+      "trade_offs": "LMS tools stop behind login walls (leaving public .edu PDFs exposed); probabilistic AI invites Goodhart's Law fake-green scoring; recurring HTML wrappers vanish on cancellation."
+    },
+    {
+      "archetype_id": 4,
+      "name": "Developer PDF SDKs, Cloud APIs & Open-Source Generators",
+      "exemplars": ["iText 9", "Apryse SDK", "PDFix SDK", "Nutrient (ex-PSPDFKit)", "Adobe Auto-Tag API", "WeasyPrint", "Puppeteer", "pdfmake", "JasperReports"],
+      "pdf_ua_1": "High in commercial SDKs; mixed in OSS",
+      "pdf_ua_2": "Ecosystem leaders for native PDF/UA-2 emission (iText 9, Apryse, PDFix)",
+      "pdf_a_3b_zugferd_xml": "Supported in commercial iText / PDFix",
+      "strengths": "Best-in-class for greenfield programmatic PDF authoring from code/HTML, native ISO 14289-2 (PDF/UA-2) generation, broad document ops, and offline SDK embedding.",
+      "trade_offs": "Viral GNU AGPLv3 copyleft risk on iText Core; OSS HTML engines often fail veraPDF; Adobe Auto-Tag API caps at 200 non-scanned / 100 scanned pages with 24h cloud retention."
+    },
+    {
+      "archetype_id": 5,
+      "name": "Standalone Open-Source & Free Conformance Validators",
+      "exemplars": ["veraPDF (MPL-2.0/GPLv3+)", "PAC 2024/2026 (axes4)", "PAVE (ZHAW)"],
+      "pdf_ua_1": "Authoritative ground-truth oracles",
+      "pdf_ua_2": "Authoritative ground-truth oracles (veraPDF, PAC)",
+      "pdf_a_3b_zugferd_xml": "Authoritative PDF/A-3b oracle (veraPDF)",
+      "strengths": "Objective verification oracles for CI/CD gates, academic benchmarks, and procurement audits; veraPDF MPL-2.0 enables permissive commercial embedding.",
+      "trade_offs": "Verification only (zero automated batch remediation); PAC 2026 is Windows-only; PAVE prohibits confidential/personal files."
+    },
+    {
+      "archetype_id": 6,
+      "name": "Deterministic Multi-Gate Compilers & Agentic MCP Gateways",
+      "exemplars": ["WCAGDoc (Apache PDFBox + embedded veraPDF + 4-Gate QA + Streamable HTTP MCP)"],
+      "pdf_ua_1": "Deterministic 4-Gate compiled",
+      "pdf_ua_2": "Validated via veraPDF (native emission NOT yet supported — conceded to commercial SDKs)",
+      "pdf_a_3b_zugferd_xml": "Dual PDF/UA-1 + PDF/A-3b + bit-exact XML SHA-256 + WCAG 2.2 AA HTML5",
+      "strengths": "Optimal for high-volume remediation of existing/legacy PDFs across mixed Mac/Win teams, AI agent/CI pipelines (MCP), dual ZUGFeRD + PDF/UA-1 billing, and pixel-locked contrast surgery (Zero AGPL).",
+      "trade_offs": "Does not replace Track 2 human semantic attestation (47/136 Matterhorn checkpoints); does not yet emit native PDF/UA-2; not a visual PDF/AcroForm authoring editor; hosted cloud lacks SOC 2 Type II / ISO 27001 as of Jan 2027 (ePHI/EU-domestic workloads require Customer-VPC Docker)."
+    }
+  ],
+  "excluded_overlay_note": "Client-side JavaScript overlays (accessiBe, UserWay) are excluded from the six PDF archetypes because they provide 0% binary PDF/UA coverage (FTC $1M accessiBe consent order Apr 2025; refund claims Dec 17, 2026 – Mar 17, 2027).",
+  "tco_model": {
+    "overall_compression_range": "1.4x-27.3x",
+    "desktop_and_managed_compression_range": "2.4x-27.3x",
+    "vendor_disclosure": "Deterministic Track 1 column uses published WCAGDoc v3.0.0 list pricing plus budgeted internal Track 2 human QA labor (60-200h/yr risk-stratified human sampling on high-impact forms/templates rather than 100% page-by-page bureau review).",
+    "archetypes": [
+      {
+        "id": "A",
+        "name": "U.S. 20,000-FTE Public University",
+        "annual_pages": 40000,
+        "currency": "USD",
+        "qa_hourly_rate": 40,
+        "track2_qa_hours": 200,
+        "deterministic_software_yr1": 5680,
+        "deterministic_qa_labor_yr1": 8000,
+        "deterministic_all_in_yr1": 13680,
+        "deterministic_per_page_all_in": 0.34,
+        "incumbent_benchmarks_yr1": [
+          {"label": "Allyant Managed Bureau (low)", "cost": 144000},
+          {"label": "Allyant Managed Bureau (high)", "cost": 374000},
+          {"label": "Acrobat Pro Manual (50 seats)", "cost": 281061},
+          {"label": "Adobe Auto-Tag API + Teams", "cost": 141061},
+          {"label": "Anthology Ally (15k-25k FTE + overflow)", "cost": 126000},
+          {"label": "Equidox / CommonLook (low)", "cost": 95000},
+          {"label": "Equidox / CommonLook (high)", "cost": 110000},
+          {"label": "Continual Engine Managed (VHEAP)", "cost": 73500}
+        ],
+        "compression_min_x": 5.4,
+        "compression_max_x": 27.3
+      },
+      {
+        "id": "B",
+        "name": "15-Person Web/CMS Digital Agency (50 Retainer Clients)",
+        "annual_pages": 12000,
+        "currency": "USD",
+        "qa_hourly_rate": 85,
+        "track2_qa_hours": 60,
+        "deterministic_software_yr1": 1690,
+        "deterministic_qa_labor_yr1": 5100,
+        "deterministic_all_in_yr1": 6790,
+        "incumbent_benchmarks_yr1": [
+          {"label": "CommonLook Commercial (3 seats + VM)", "cost": 121714},
+          {"label": "axesPDF (5 seats + Parallels + manual)", "cost": 106500},
+          {"label": "Managed Bureau ($6/pg)", "cost": 74550},
+          {"label": "PDFix Enterprise (5 seats + JSON QA)", "cost": 64900}
+        ],
+        "compression_min_x": 9.6,
+        "compression_max_x": 17.9
+      },
+      {
+        "id": "C",
+        "name": "Mid-Size IR / ESG / AEC Consultancy (25 x 200p Reports)",
+        "annual_pages": 5000,
+        "currency": "USD",
+        "qa_hourly_rate": 110,
+        "track2_qa_hours": 75,
+        "deterministic_software_yr1": 1690,
+        "deterministic_qa_labor_yr1": 8250,
+        "deterministic_all_in_yr1": 9940,
+        "incumbent_benchmarks_yr1": [
+          {"label": "Acrobat Pro Manual + Re-Export Rework", "cost": 139803},
+          {"label": "Managed Bureau + Q1 48-hr Rush (low)", "cost": 62750},
+          {"label": "Managed Bureau + Q1 48-hr Rush (high)", "cost": 134750},
+          {"label": "axesPDF (8 Mac seats + VMs)", "cost": 23700},
+          {"label": "CommonLook (4 seats, non-comm)", "cost": 17948},
+          {"label": "CommonLook (4 seats, commercial)", "cost": 60352}
+        ],
+        "compression_min_x": 1.8,
+        "compression_min_standard_desktop_x": 2.4,
+        "compression_max_x": 14.1
+      },
+      {
+        "id": "D",
+        "name": "German ZUGFeRD / Factur-X Billing ISV",
+        "annual_pages": 300000,
+        "currency": "EUR",
+        "dev_week_rate": 2500,
+        "deterministic_api_yr1": 12088,
+        "deterministic_api_yr2_ongoing": 9588,
+        "deterministic_api_per_invoice_ongoing": 0.032,
+        "deterministic_vpc_oem_yr1_range": [14500, 38500],
+        "incumbent_benchmarks_yr1": [
+          {"label": "Adobe Auto-Tag API (3M tx/yr, no ZUGFeRD XML guarantee)", "cost": 143000},
+          {"label": "DIY Open-Source (low, +€15k/yr maint)", "cost": 45000},
+          {"label": "DIY Open-Source (high, +€15k/yr maint)", "cost": 75000},
+          {"label": "iText Commercial OEM (low)", "cost": 25000},
+          {"label": "iText Commercial OEM (high)", "cost": 65000},
+          {"label": "PDFix SDK (300k/yr + offline server, low)", "cost": 17500},
+          {"label": "PDFix SDK (300k/yr + offline server, high)", "cost": 35000}
+        ],
+        "compression_min_x": 1.4,
+        "compression_max_x": 11.8
+      }
+    ]
+  },
+  "parametric_market_sensitivity": {
+    "in_scope_organizations": 595462,
+    "backlog_organizations": 531288,
+    "backlog_pct": 89.2,
+    "serviceable_sam_organizations": 182972,
+    "doj_2024_fria_10yr_pv_usd_billions": [21.0, 34.0],
+    "scenarios": [
+      {
+        "scenario": "low_minus_40pct",
+        "annual_unremediated_pages_billions": 5.26,
+        "manual_deadweight_usd_billions": [21.0, 31.5],
+        "deterministic_software_tam_usd_billions": 0.63,
+        "deterministic_software_sam_usd_millions": 212.3
+      },
+      {
+        "scenario": "central_estimate",
+        "annual_unremediated_pages_billions": 8.76,
+        "manual_deadweight_usd_billions": [35.0, 52.6],
+        "deterministic_software_tam_usd_billions": 1.05,
+        "deterministic_software_sam_usd_millions": 353.9
+      },
+      {
+        "scenario": "high_plus_40pct",
+        "annual_unremediated_pages_billions": 12.26,
+        "manual_deadweight_usd_billions": [49.0, 73.6],
+        "deterministic_software_tam_usd_billions": 1.47,
+        "deterministic_software_sam_usd_millions": 495.5
+      }
+    ]
+  },
+  "deployment_and_compliance_facts": {
+    "hosted_cloud_topology": "US-West volatile RAM (tmpfs) zero-disk-retention compute behind Cloudflare Edge",
+    "eu_hosted_cloud_region": false,
+    "strict_eu_hipaa_residency_option": "Self-Hosted Air-Gapped Customer-VPC Docker",
+    "soc2_type_ii_status": "Not Yet Obtained (as of January 2027)",
+    "iso_27001_status": "Not Yet Obtained (as of January 2027)",
+    "emitted_standards": ["ISO 14289-1 (PDF/UA-1)", "ISO 19005-3 (PDF/A-3b)", "WCAG 2.2 AA HTML5"],
+    "validated_standards_via_verapdf": ["PDF/UA-1", "PDF/UA-2", "PDF/A-3b"],
+    "native_pdf_ua_2_emission": false
+  }
+}

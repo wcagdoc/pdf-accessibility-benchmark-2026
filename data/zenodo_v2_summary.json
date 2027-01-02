@@ -1,0 +1,954 @@
+{
+  "version": "zenodo_v2.0.0",
+  "counts": {
+    "benchmarked_raw": 2939,
+    "compiled_raw": 2579,
+    "compiled_dedup": 2564,
+    "non_compiled_raw": 360,
+    "assessed_raw": 2117,
+    "assessed_dedup": 2105,
+    "open_web_compiled_dedup": 2119,
+    "open_web_assessed_dedup": 1750,
+    "fixtures_compiled_dedup": 445,
+    "fixtures_assessed_dedup": 355,
+    "fg_raw_clean": 848,
+    "fg_dedup_clean": 847,
+    "fg_open_web_dedup": 821,
+    "fg_fixtures_dedup": 26,
+    "verapdf_assertions_raw": 192317124,
+    "sampled_spans_raw": 10790604,
+    "compiled_pages_raw": 36410,
+    "total_compute_hours_raw": 19.59,
+    "ssim_eq1_n": 1553,
+    "ssim_eq1_fg": 581,
+    "ssim_eq1_fg_pct": 37.41,
+    "ssim_lt1_n": 552,
+    "ssim_lt1_fg": 266,
+    "ssim_lt1_fg_pct": 48.19
+  },
+  "headline_cluster_cis": {
+    "all_dedup_vector_fg": {
+      "est": 40.24,
+      "ci_lo": 33.18,
+      "ci_hi": 48.66,
+      "domains": 643
+    },
+    "open_web_vector_fg": {
+      "est": 46.91,
+      "ci_lo": 40.31,
+      "ci_hi": 54.71,
+      "domains": 632
+    },
+    "open_web_broad_fg": {
+      "est": 37.98,
+      "ci_lo": 23.58,
+      "ci_hi": 52.42,
+      "domains": 85
+    },
+    "open_web_stress_v7_fg": {
+      "est": 55.41,
+      "ci_lo": 50.72,
+      "ci_hi": 59.84,
+      "domains": 561
+    },
+    "fixtures_vector_fg": {
+      "est": 7.32,
+      "ci_lo": 2.63,
+      "ci_hi": 12.17,
+      "domains": 13
+    },
+    "open_web_pt_minus_unt_pp": {
+      "est": -9.51,
+      "ci_lo": -20.96,
+      "ci_hi": 0.7,
+      "domains": 632
+    },
+    "open_web_pt_vs_unt_or": {
+      "est": 0.68,
+      "ci_lo": 0.43,
+      "ci_hi": 1.03,
+      "domains": 632
+    },
+    "all_pt_minus_unt_pp": {
+      "est": -11.27,
+      "ci_lo": -22.49,
+      "ci_hi": 0.51,
+      "domains": 643
+    },
+    "all_pt_vs_unt_or": {
+      "est": 0.62,
+      "ci_lo": 0.39,
+      "ci_hi": 1.02,
+      "domains": 643
+    }
+  },
+  "gini_failed_spans_dedup_assessed": 0.921,
+  "lorenz_curve": [
+    {
+      "top_doc_pct": 0.5,
+      "cum_failed_span_pct": 32.63
+    },
+    {
+      "top_doc_pct": 1,
+      "cum_failed_span_pct": 43.96
+    },
+    {
+      "top_doc_pct": 2,
+      "cum_failed_span_pct": 56.77
+    },
+    {
+      "top_doc_pct": 5,
+      "cum_failed_span_pct": 75.54
+    },
+    {
+      "top_doc_pct": 10,
+      "cum_failed_span_pct": 87.79
+    },
+    {
+      "top_doc_pct": 15,
+      "cum_failed_span_pct": 93.5
+    },
+    {
+      "top_doc_pct": 20,
+      "cum_failed_span_pct": 96.41
+    },
+    {
+      "top_doc_pct": 30,
+      "cum_failed_span_pct": 99.31
+    },
+    {
+      "top_doc_pct": 40,
+      "cum_failed_span_pct": 100.0
+    },
+    {
+      "top_doc_pct": 50,
+      "cum_failed_span_pct": 100.0
+    },
+    {
+      "top_doc_pct": 75,
+      "cum_failed_span_pct": 100.0
+    },
+    {
+      "top_doc_pct": 100,
+      "cum_failed_span_pct": 100.0
+    }
+  ],
+  "waves": [
+    {
+      "wave": "v3_wild",
+      "compiled_dedup": 231,
+      "assessed_dedup": 203,
+      "unassessed": 28,
+      "open_web_assessed": 36,
+      "fixture_assessed": 167,
+      "fg_all": 18,
+      "fg_all_pct": 8.87,
+      "fg_all_comp_pct": 7.79,
+      "fg_web": 13,
+      "fg_web_pct": 36.11,
+      "cluster_ci_lo": 0.36,
+      "cluster_ci_hi": 28.57,
+      "domains": 8
+    },
+    {
+      "wave": "v4_blind",
+      "compiled_dedup": 422,
+      "assessed_dedup": 370,
+      "unassessed": 52,
+      "open_web_assessed": 295,
+      "fixture_assessed": 75,
+      "fg_all": 141,
+      "fg_all_pct": 38.11,
+      "fg_all_comp_pct": 33.41,
+      "fg_web": 136,
+      "fg_web_pct": 46.1,
+      "cluster_ci_lo": 8.42,
+      "cluster_ci_hi": 69.93,
+      "domains": 9
+    },
+    {
+      "wave": "v5_holdout",
+      "compiled_dedup": 51,
+      "assessed_dedup": 44,
+      "unassessed": 7,
+      "open_web_assessed": 40,
+      "fixture_assessed": 4,
+      "fg_all": 18,
+      "fg_all_pct": 40.91,
+      "fg_all_comp_pct": 35.29,
+      "fg_web": 17,
+      "fg_web_pct": 42.5,
+      "cluster_ci_lo": 15.38,
+      "cluster_ci_hi": 64.29,
+      "domains": 8
+    },
+    {
+      "wave": "v6_customer",
+      "compiled_dedup": 342,
+      "assessed_dedup": 221,
+      "unassessed": 121,
+      "open_web_assessed": 221,
+      "fixture_assessed": 0,
+      "fg_all": 77,
+      "fg_all_pct": 34.84,
+      "fg_all_comp_pct": 22.51,
+      "fg_web": 77,
+      "fg_web_pct": 34.84,
+      "cluster_ci_lo": 20.69,
+      "cluster_ci_hi": 50.0,
+      "domains": 23
+    },
+    {
+      "wave": "v7_core",
+      "compiled_dedup": 960,
+      "assessed_dedup": 849,
+      "unassessed": 111,
+      "open_web_assessed": 764,
+      "fixture_assessed": 85,
+      "fg_all": 421,
+      "fg_all_pct": 49.59,
+      "fg_all_comp_pct": 43.85,
+      "fg_web": 410,
+      "fg_web_pct": 53.66,
+      "cluster_ci_lo": 43.46,
+      "cluster_ci_hi": 55.58,
+      "domains": 484
+    },
+    {
+      "wave": "v7_giant",
+      "compiled_dedup": 142,
+      "assessed_dedup": 134,
+      "unassessed": 8,
+      "open_web_assessed": 133,
+      "fixture_assessed": 1,
+      "fg_all": 88,
+      "fg_all_pct": 65.67,
+      "fg_all_comp_pct": 61.97,
+      "fg_web": 87,
+      "fg_web_pct": 65.41,
+      "cluster_ci_lo": 56.64,
+      "cluster_ci_hi": 75.83,
+      "domains": 107
+    },
+    {
+      "wave": "v8_core",
+      "compiled_dedup": 416,
+      "assessed_dedup": 284,
+      "unassessed": 132,
+      "open_web_assessed": 261,
+      "fixture_assessed": 23,
+      "fg_all": 84,
+      "fg_all_pct": 29.58,
+      "fg_all_comp_pct": 20.19,
+      "fg_web": 81,
+      "fg_web_pct": 31.03,
+      "cluster_ci_lo": 22.13,
+      "cluster_ci_hi": 38.57,
+      "domains": 56
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Design_Marketing_Brochures",
+      "n_assessed": 311,
+      "fg": 226,
+      "fg_pct": 72.67,
+      "cluster_ci": [
+        65.63,
+        80.94
+      ],
+      "domains": 216,
+      "pt_fg": 101,
+      "pt_n": 151,
+      "pt_pct": 66.89,
+      "unt_fg": 125,
+      "unt_n": 160,
+      "unt_pct": 78.12,
+      "or": 0.566,
+      "fisher_p": 0.030537910895159424,
+      "holm_p": 0.15268955447579713
+    },
+    {
+      "sector": "Finance_Commerce_EAA",
+      "n_assessed": 392,
+      "fg": 230,
+      "fg_pct": 58.67,
+      "cluster_ci": [
+        42.02,
+        73.06
+      ],
+      "domains": 101,
+      "pt_fg": 56,
+      "pt_n": 141,
+      "pt_pct": 39.72,
+      "unt_fg": 174,
+      "unt_n": 251,
+      "unt_pct": 69.32,
+      "or": 0.292,
+      "fisher_p": 2.0010336408325014e-08,
+      "holm_p": 1.4007235485827509e-07
+    },
+    {
+      "sector": "Academic_STEM_Standards",
+      "n_assessed": 153,
+      "fg": 80,
+      "fg_pct": 52.29,
+      "cluster_ci": [
+        17.92,
+        82.43
+      ],
+      "domains": 5,
+      "pt_fg": 10,
+      "pt_n": 22,
+      "pt_pct": 45.45,
+      "unt_fg": 70,
+      "unt_n": 131,
+      "unt_pct": 53.44,
+      "or": 0.726,
+      "fisher_p": 0.5001935446397778,
+      "holm_p": 1.0
+    },
+    {
+      "sector": "HigherEd_ADA_Public",
+      "n_assessed": 268,
+      "fg": 126,
+      "fg_pct": 47.01,
+      "cluster_ci": [
+        38.7,
+        54.96
+      ],
+      "domains": 174,
+      "pt_fg": 62,
+      "pt_n": 140,
+      "pt_pct": 44.29,
+      "unt_fg": 64,
+      "unt_n": 128,
+      "unt_pct": 50.0,
+      "or": 0.795,
+      "fisher_p": 0.39162181959498815,
+      "holm_p": 1.0
+    },
+    {
+      "sector": "General_Web_Archival_I18n",
+      "n_assessed": 289,
+      "fg": 92,
+      "fg_pct": 31.83,
+      "cluster_ci": [
+        26.0,
+        45.22
+      ],
+      "domains": 48,
+      "pt_fg": 32,
+      "pt_n": 110,
+      "pt_pct": 29.09,
+      "unt_fg": 60,
+      "unt_n": 179,
+      "unt_pct": 33.52,
+      "or": 0.814,
+      "fisher_p": 0.5156954183803591,
+      "holm_p": 1.0
+    },
+    {
+      "sector": "Forms_Tables_Enterprise",
+      "n_assessed": 175,
+      "fg": 42,
+      "fg_pct": 24.0,
+      "cluster_ci": [
+        14.29,
+        38.24
+      ],
+      "domains": 86,
+      "pt_fg": 24,
+      "pt_n": 105,
+      "pt_pct": 22.86,
+      "unt_fg": 18,
+      "unt_n": 70,
+      "unt_pct": 25.71,
+      "or": 0.856,
+      "fisher_p": 0.7192478190502556,
+      "holm_p": 1.0
+    },
+    {
+      "sector": "Government_Municipal_Legal",
+      "n_assessed": 162,
+      "fg": 25,
+      "fg_pct": 15.43,
+      "cluster_ci": [
+        6.47,
+        31.0
+      ],
+      "domains": 22,
+      "pt_fg": 17,
+      "pt_n": 61,
+      "pt_pct": 27.87,
+      "unt_fg": 8,
+      "unt_n": 101,
+      "unt_pct": 7.92,
+      "or": 4.491,
+      "fisher_p": 0.0012709563385798746,
+      "holm_p": 0.007625738031479248
+    },
+    {
+      "sector": "Validator_Parser_Fixtures",
+      "n_assessed": 355,
+      "fg": 26,
+      "fg_pct": 7.32,
+      "cluster_ci": [
+        2.63,
+        12.17
+      ],
+      "domains": 13,
+      "pt_fg": 11,
+      "pt_n": 193,
+      "pt_pct": 5.7,
+      "unt_fg": 15,
+      "unt_n": 162,
+      "unt_pct": 9.26,
+      "or": 0.592,
+      "fisher_p": 0.22379179719438969,
+      "holm_p": null
+    }
+  ],
+  "page_bins": [
+    {
+      "bin": "1-5p",
+      "bench_n": 1679,
+      "timeout_n": 1,
+      "timeout_pct": 0.06,
+      "assessed_n": 1157,
+      "fg_all": 274,
+      "fg_all_pct": 23.68,
+      "open_web_n": 818,
+      "fg_web": 255,
+      "fg_web_pct": 31.17,
+      "pt_pct": 19.38,
+      "unt_pct": 27.54
+    },
+    {
+      "bin": "6-20p",
+      "bench_n": 724,
+      "timeout_n": 5,
+      "timeout_pct": 0.69,
+      "assessed_n": 549,
+      "fg_all": 316,
+      "fg_all_pct": 57.56,
+      "open_web_n": 537,
+      "fg_web": 311,
+      "fg_web_pct": 57.91,
+      "pt_pct": 49.51,
+      "unt_pct": 62.32
+    },
+    {
+      "bin": "21-50p",
+      "bench_n": 317,
+      "timeout_n": 7,
+      "timeout_pct": 2.21,
+      "assessed_n": 265,
+      "fg_all": 169,
+      "fg_all_pct": 63.77,
+      "open_web_n": 262,
+      "fg_web": 168,
+      "fg_web_pct": 64.12,
+      "pt_pct": 57.41,
+      "unt_pct": 68.15
+    },
+    {
+      "bin": "51-100p",
+      "bench_n": 85,
+      "timeout_n": 1,
+      "timeout_pct": 1.18,
+      "assessed_n": 74,
+      "fg_all": 54,
+      "fg_all_pct": 72.97,
+      "open_web_n": 74,
+      "fg_web": 54,
+      "fg_web_pct": 72.97,
+      "pt_pct": 77.42,
+      "unt_pct": 69.77
+    },
+    {
+      "bin": "101-200p",
+      "bench_n": 58,
+      "timeout_n": 7,
+      "timeout_pct": 12.07,
+      "assessed_n": 45,
+      "fg_all": 28,
+      "fg_all_pct": 62.22,
+      "open_web_n": 44,
+      "fg_web": 27,
+      "fg_web_pct": 61.36,
+      "pt_pct": 64.0,
+      "unt_pct": 60.0
+    },
+    {
+      "bin": ">200p",
+      "bench_n": 38,
+      "timeout_n": 15,
+      "timeout_pct": 39.47,
+      "assessed_n": 15,
+      "fg_all": 6,
+      "fg_all_pct": 40.0,
+      "open_web_n": 15,
+      "fg_web": 6,
+      "fg_web_pct": 40.0,
+      "pt_pct": 50.0,
+      "unt_pct": 28.57
+    }
+  ],
+  "generators_v78": [
+    {
+      "generator": "Other/Unknown",
+      "n_assessed": 299,
+      "fg": 134,
+      "fg_pct": 44.82,
+      "fg_wilson_ci": [
+        39.28,
+        50.48
+      ],
+      "rescue_eval_n": 132,
+      "rescued_n": 105,
+      "rescue_pct": 79.55,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Word/Office",
+      "n_assessed": 277,
+      "fg": 65,
+      "fg_pct": 23.47,
+      "fg_wilson_ci": [
+        18.86,
+        28.8
+      ],
+      "rescue_eval_n": 65,
+      "rescued_n": 54,
+      "rescue_pct": 83.08,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Adobe InDesign",
+      "n_assessed": 272,
+      "fg": 182,
+      "fg_pct": 66.91,
+      "fg_wilson_ci": [
+        61.12,
+        72.23
+      ],
+      "rescue_eval_n": 179,
+      "rescued_n": 120,
+      "rescue_pct": 67.04,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "LaTeX/TeX",
+      "n_assessed": 129,
+      "fg": 56,
+      "fg_pct": 43.41,
+      "fg_wilson_ci": [
+        35.17,
+        52.03
+      ],
+      "rescue_eval_n": 56,
+      "rescued_n": 50,
+      "rescue_pct": 89.29,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Adobe Acrobat/PDF Lib",
+      "n_assessed": 84,
+      "fg": 27,
+      "fg_pct": 32.14,
+      "fg_wilson_ci": [
+        23.13,
+        42.72
+      ],
+      "rescue_eval_n": 24,
+      "rescued_n": 17,
+      "rescue_pct": 70.83,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Canva",
+      "n_assessed": 63,
+      "fg": 41,
+      "fg_pct": 65.08,
+      "fg_wilson_ci": [
+        52.75,
+        75.67
+      ],
+      "rescue_eval_n": 41,
+      "rescued_n": 36,
+      "rescue_pct": 87.8,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Adobe Illustrator",
+      "n_assessed": 38,
+      "fg": 34,
+      "fg_pct": 89.47,
+      "fg_wilson_ci": [
+        75.87,
+        95.83
+      ],
+      "rescue_eval_n": 33,
+      "rescued_n": 19,
+      "rescue_pct": 57.58,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Chromium/HTML-to-PDF",
+      "n_assessed": 29,
+      "fg": 13,
+      "fg_pct": 44.83,
+      "fg_wilson_ci": [
+        28.41,
+        62.45
+      ],
+      "rescue_eval_n": 13,
+      "rescued_n": 13,
+      "rescue_pct": 100.0,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "PowerPoint/Slides",
+      "n_assessed": 29,
+      "fg": 25,
+      "fg_pct": 86.21,
+      "fg_wilson_ci": [
+        69.44,
+        94.5
+      ],
+      "rescue_eval_n": 25,
+      "rescued_n": 17,
+      "rescue_pct": 68.0,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Excel/Spreadsheets",
+      "n_assessed": 17,
+      "fg": 5,
+      "fg_pct": 29.41,
+      "fg_wilson_ci": [
+        13.28,
+        53.13
+      ],
+      "rescue_eval_n": 5,
+      "rescued_n": 5,
+      "rescue_pct": 100.0,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Programmatic SDK",
+      "n_assessed": 16,
+      "fg": 4,
+      "fg_pct": 25.0,
+      "fg_wilson_ci": [
+        10.18,
+        49.5
+      ],
+      "rescue_eval_n": 4,
+      "rescued_n": 3,
+      "rescue_pct": 75.0,
+      "exploratory_lt15": false
+    },
+    {
+      "generator": "Figma",
+      "n_assessed": 7,
+      "fg": 6,
+      "fg_pct": 85.71,
+      "fg_wilson_ci": [
+        48.69,
+        97.43
+      ],
+      "rescue_eval_n": 6,
+      "rescued_n": 1,
+      "rescue_pct": 16.67,
+      "exploratory_lt15": true
+    },
+    {
+      "generator": "Ghostscript/Cairo/Quartz",
+      "n_assessed": 7,
+      "fg": 1,
+      "fg_pct": 14.29,
+      "fg_wilson_ci": [
+        2.57,
+        51.31
+      ],
+      "rescue_eval_n": 1,
+      "rescued_n": 1,
+      "rescue_pct": 100.0,
+      "exploratory_lt15": true
+    }
+  ],
+  "generator_sector_heatmap_v78": {
+    "Word/Office": {
+      "Design_Marketing_Brochures": {
+        "n": 24,
+        "fg": 8,
+        "pct": 33.3
+      },
+      "Finance_Commerce_EAA": {
+        "n": 51,
+        "fg": 17,
+        "pct": 33.3
+      },
+      "HigherEd_ADA_Public": {
+        "n": 85,
+        "fg": 24,
+        "pct": 28.2
+      },
+      "General_Web_Archival_I18n": {
+        "n": 40,
+        "fg": 8,
+        "pct": 20.0
+      },
+      "Forms_Tables_Enterprise": {
+        "n": 30,
+        "fg": 5,
+        "pct": 16.7
+      },
+      "Validator_Parser_Fixtures": {
+        "n": 47,
+        "fg": 3,
+        "pct": 6.4
+      }
+    },
+    "Adobe InDesign": {
+      "Design_Marketing_Brochures": {
+        "n": 109,
+        "fg": 90,
+        "pct": 82.6
+      },
+      "Finance_Commerce_EAA": {
+        "n": 77,
+        "fg": 40,
+        "pct": 51.9
+      },
+      "HigherEd_ADA_Public": {
+        "n": 17,
+        "fg": 13,
+        "pct": 76.5
+      },
+      "General_Web_Archival_I18n": {
+        "n": 31,
+        "fg": 19,
+        "pct": 61.3
+      },
+      "Forms_Tables_Enterprise": {
+        "n": 29,
+        "fg": 16,
+        "pct": 55.2
+      },
+      "Validator_Parser_Fixtures": {
+        "n": 9,
+        "fg": 4,
+        "pct": 44.4
+      }
+    },
+    "LaTeX/TeX": {
+      "Design_Marketing_Brochures": {
+        "n": 10,
+        "fg": 6,
+        "pct": 60.0
+      },
+      "Finance_Commerce_EAA": {
+        "n": 33,
+        "fg": 15,
+        "pct": 45.5
+      },
+      "HigherEd_ADA_Public": {
+        "n": 59,
+        "fg": 26,
+        "pct": 44.1
+      },
+      "General_Web_Archival_I18n": {
+        "n": 10,
+        "fg": 4,
+        "pct": 40.0
+      },
+      "Forms_Tables_Enterprise": {
+        "n": 4,
+        "fg": 2,
+        "pct": 50.0
+      },
+      "Validator_Parser_Fixtures": {
+        "n": 13,
+        "fg": 3,
+        "pct": 23.1
+      }
+    },
+    "Adobe Acrobat/PDF Lib": {
+      "Design_Marketing_Brochures": {
+        "n": 8,
+        "fg": 7,
+        "pct": 87.5
+      },
+      "Finance_Commerce_EAA": {
+        "n": 10,
+        "fg": 5,
+        "pct": 50.0
+      },
+      "HigherEd_ADA_Public": {
+        "n": 22,
+        "fg": 7,
+        "pct": 31.8
+      },
+      "General_Web_Archival_I18n": {
+        "n": 17,
+        "fg": 2,
+        "pct": 11.8
+      },
+      "Forms_Tables_Enterprise": {
+        "n": 24,
+        "fg": 6,
+        "pct": 25.0
+      },
+      "Validator_Parser_Fixtures": {
+        "n": 3,
+        "fg": 0,
+        "pct": 0.0
+      }
+    },
+    "Canva": {
+      "Design_Marketing_Brochures": {
+        "n": 59,
+        "fg": 38,
+        "pct": 64.4
+      },
+      "HigherEd_ADA_Public": {
+        "n": 3,
+        "fg": 2,
+        "pct": 66.7
+      },
+      "Forms_Tables_Enterprise": {
+        "n": 1,
+        "fg": 1,
+        "pct": 100.0
+      }
+    },
+    "Adobe Illustrator": {
+      "Design_Marketing_Brochures": {
+        "n": 18,
+        "fg": 17,
+        "pct": 94.4
+      },
+      "Finance_Commerce_EAA": {
+        "n": 10,
+        "fg": 8,
+        "pct": 80.0
+      },
+      "HigherEd_ADA_Public": {
+        "n": 7,
+        "fg": 7,
+        "pct": 100.0
+      },
+      "General_Web_Archival_I18n": {
+        "n": 1,
+        "fg": 1,
+        "pct": 100.0
+      },
+      "Forms_Tables_Enterprise": {
+        "n": 1,
+        "fg": 1,
+        "pct": 100.0
+      },
+      "Validator_Parser_Fixtures": {
+        "n": 1,
+        "fg": 0,
+        "pct": 0.0
+      }
+    },
+    "Chromium/HTML-to-PDF": {
+      "Design_Marketing_Brochures": {
+        "n": 6,
+        "fg": 3,
+        "pct": 50.0
+      },
+      "Finance_Commerce_EAA": {
+        "n": 4,
+        "fg": 2,
+        "pct": 50.0
+      },
+      "HigherEd_ADA_Public": {
+        "n": 4,
+        "fg": 2,
+        "pct": 50.0
+      },
+      "General_Web_Archival_I18n": {
+        "n": 15,
+        "fg": 6,
+        "pct": 40.0
+      }
+    },
+    "PowerPoint/Slides": {
+      "Design_Marketing_Brochures": {
+        "n": 14,
+        "fg": 12,
+        "pct": 85.7
+      },
+      "Finance_Commerce_EAA": {
+        "n": 6,
+        "fg": 6,
+        "pct": 100.0
+      },
+      "HigherEd_ADA_Public": {
+        "n": 5,
+        "fg": 5,
+        "pct": 100.0
+      },
+      "General_Web_Archival_I18n": {
+        "n": 4,
+        "fg": 2,
+        "pct": 50.0
+      }
+    },
+    "Excel/Spreadsheets": {
+      "Design_Marketing_Brochures": {
+        "n": 1,
+        "fg": 0,
+        "pct": 0.0
+      },
+      "Finance_Commerce_EAA": {
+        "n": 1,
+        "fg": 0,
+        "pct": 0.0
+      },
+      "HigherEd_ADA_Public": {
+        "n": 6,
+        "fg": 3,
+        "pct": 50.0
+      },
+      "General_Web_Archival_I18n": {
+        "n": 1,
+        "fg": 0,
+        "pct": 0.0
+      },
+      "Forms_Tables_Enterprise": {
+        "n": 8,
+        "fg": 2,
+        "pct": 25.0
+      }
+    },
+    "Programmatic SDK": {
+      "Design_Marketing_Brochures": {
+        "n": 2,
+        "fg": 2,
+        "pct": 100.0
+      },
+      "Finance_Commerce_EAA": {
+        "n": 7,
+        "fg": 0,
+        "pct": 0.0
+      },
+      "HigherEd_ADA_Public": {
+        "n": 1,
+        "fg": 0,
+        "pct": 0.0
+      },
+      "General_Web_Archival_I18n": {
+        "n": 6,
+        "fg": 2,
+        "pct": 33.3
+      }
+    }
+  }
+}

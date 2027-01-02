@@ -1,0 +1,2251 @@
+{
+  "n_total": 60,
+  "systems": {
+    "0_raw_unremediated": {
+      "n": 60,
+      "ua1_pass": 1,
+      "ua1_pct": 1.7,
+      "g2_assessed": 58,
+      "g2_pass": 47,
+      "g2_fail": 11,
+      "g2_pass_pct": 81.0,
+      "fake_green_n": 1,
+      "fake_green_pct": 1.7,
+      "g1_and_g2_pass": 0,
+      "g1_and_g2_pct": 0.0,
+      "median_ssim": 1.0,
+      "ssim_ge_096": 60,
+      "zugferd_valid_raw_n": 10,
+      "zugferd_3b_pass": 10,
+      "zugferd_dual_ua1_3b": 0,
+      "g1_and_g2_pass_strict_60": 0,
+      "g1_and_g2_pct_strict_60": 0.0,
+      "g1_and_g2_pct_assessed": 0.0
+    },
+    "1_chromium_html_reflow": {
+      "n": 60,
+      "ua1_pass": 0,
+      "ua1_pct": 0.0,
+      "g2_assessed": 50,
+      "g2_pass": 44,
+      "g2_fail": 6,
+      "g2_pass_pct": 88.0,
+      "fake_green_n": 0,
+      "fake_green_pct": 0.0,
+      "g1_and_g2_pass": 0,
+      "g1_and_g2_pct": 0.0,
+      "median_ssim": 0.1663,
+      "ssim_ge_096": 0,
+      "zugferd_valid_raw_n": 10,
+      "zugferd_3b_pass": 0,
+      "zugferd_dual_ua1_3b": 0,
+      "g1_and_g2_pass_strict_60": 0,
+      "g1_and_g2_pct_strict_60": 0.0,
+      "g1_and_g2_pct_assessed": 0.0
+    },
+    "2_structural_only_no_contrast": {
+      "n": 60,
+      "ua1_pass": 60,
+      "ua1_pct": 100.0,
+      "g2_assessed": 58,
+      "g2_pass": 47,
+      "g2_fail": 11,
+      "g2_pass_pct": 81.0,
+      "fake_green_n": 11,
+      "fake_green_pct": 19.0,
+      "g1_and_g2_pass": 47,
+      "g1_and_g2_pct": 78.3,
+      "median_ssim": 1.0,
+      "ssim_ge_096": 60,
+      "zugferd_valid_raw_n": 10,
+      "zugferd_3b_pass": 10,
+      "zugferd_dual_ua1_3b": 10,
+      "g1_and_g2_pass_strict_60": 47,
+      "g1_and_g2_pct_strict_60": 78.3,
+      "g1_and_g2_pct_assessed": 81.0
+    },
+    "3_full_4gate_compiler": {
+      "n": 60,
+      "ua1_pass": 60,
+      "ua1_pct": 100.0,
+      "g2_assessed": 58,
+      "g2_pass": 57,
+      "g2_fail": 1,
+      "g2_pass_pct": 98.3,
+      "fake_green_n": 1,
+      "fake_green_pct": 1.7,
+      "g1_and_g2_pass": 57,
+      "g1_and_g2_pct": 95.0,
+      "median_ssim": 1.0,
+      "ssim_ge_096": 59,
+      "zugferd_valid_raw_n": 10,
+      "zugferd_3b_pass": 10,
+      "zugferd_dual_ua1_3b": 10,
+      "g1_and_g2_pass_strict_60": 57,
+      "g1_and_g2_pct_strict_60": 95.0,
+      "g1_and_g2_pct_assessed": 98.3
+    }
+  },
+  "manifest": [
+    {
+      "id": "V7_DES169",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "nps.gov",
+      "pages": 2,
+      "source_url": "https://www.nps.gov/romo/planyourvisit/upload/ROMO_UnigridBrochure_2022.pdf",
+      "ua1_raw": true,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 2
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 2
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.0662,
+      "ssim_struct": 1.0,
+      "ssim_full": 0.9991
+    },
+    {
+      "id": "V7_FRM128",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "cms.gov",
+      "pages": 4,
+      "source_url": "https://www.cms.gov/medicare/cms-forms/cms-forms/downloads/cms1500.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 668
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 668
+      },
+      "g2_full": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 11,
+        "remediated": true
+      },
+      "ssim_chromium": 0.0547,
+      "ssim_struct": 0.965,
+      "ssim_full": 0.9595
+    },
+    {
+      "id": "V7_FRM157",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "archives.hud.gov",
+      "pages": 3,
+      "source_url": "https://archives.hud.gov/news/2009/pr09-058-hud1.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 5
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 5
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.1186,
+      "ssim_struct": 1.0,
+      "ssim_full": 0.9994
+    },
+    {
+      "id": "V7_FRM164",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "epa.gov",
+      "pages": 1,
+      "source_url": "https://www.epa.gov/sites/default/files/2018-05/documents/uniform_hazardous_waste_manifest.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 6
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 6
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.1542,
+      "ssim_struct": 0.9927,
+      "ssim_full": 0.9927
+    },
+    {
+      "id": "V7_FRM168",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "eforms.state.gov",
+      "pages": 2,
+      "source_url": "https://eforms.state.gov/Forms/ds3053.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.0814,
+      "ssim_struct": 0.9843,
+      "ssim_full": 0.9843
+    },
+    {
+      "id": "V7_FRM200",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "uscis.gov",
+      "pages": 4,
+      "source_url": "https://www.uscis.gov/sites/default/files/document/forms/i-9.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.0768,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V7_TRT201",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "ntrs.nasa.gov",
+      "pages": 23,
+      "source_url": "https://ntrs.nasa.gov/api/citations/19930088296/downloads/19930088296_Redacted.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 90
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 90
+      },
+      "g2_full": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 90,
+        "remediated": false
+      },
+      "ssim_chromium": 0.3101,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US008",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1ko.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1333,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US019",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 8,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p5.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 2
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2017,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V7_FRM232",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "vba.va.gov",
+      "pages": 7,
+      "source_url": "https://www.vba.va.gov/pubs/forms/VBA-22-1990-ARE.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1024,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US023",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1guj.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.131,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US018",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1ru.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.0721,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V7_FRM158",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "eforms.state.gov",
+      "pages": 6,
+      "source_url": "https://eforms.state.gov/Forms/ds11_pdf.PDF",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.091,
+      "ssim_struct": 0.9969,
+      "ssim_full": 0.9969
+    },
+    {
+      "id": "US015",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1vie.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1041,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US004",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1ar.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 3
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2314,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US020",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1sp.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.0798,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V7_TRT226",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "pubs.usgs.gov",
+      "pages": 10,
+      "source_url": "https://pubs.usgs.gov/of/2008/1150/appendixes/of2008-1150_appendix_b.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.3698,
+      "ssim_struct": 0.9934,
+      "ssim_full": 0.9934
+    },
+    {
+      "id": "V7_ADA174",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 6,
+      "source_url": "https://www.irs.gov/pub/irs-tege/eotopicj00.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.397,
+      "ssim_struct": 0.9695,
+      "ssim_full": 0.9695
+    },
+    {
+      "id": "US017",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 12,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p5sp.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2345,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US016",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1fa.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 4
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1421,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US002",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1ur.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2197,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US005",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1218,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V7_TRT211",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "pubs.usgs.gov",
+      "pages": 12,
+      "source_url": "https://pubs.usgs.gov/of/2008/1150/appendixes/of2008-1150_appendix_a.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2359,
+      "ssim_struct": 0.9958,
+      "ssim_full": 0.9958
+    },
+    {
+      "id": "US003",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1km.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.0623,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US010",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1tl.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.0874,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US009",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1it.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1146,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US024",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1zhs.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1901,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US021",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1pa.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.11,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US013",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1bn.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1017,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V7_FRM043",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "hud.gov",
+      "pages": 1,
+      "source_url": "https://www.hud.gov/sites/dfiles/CPD/documents/WV_Press_Special.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.8501,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V7_FRM170",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "eforms.state.gov",
+      "pages": 6,
+      "source_url": "https://eforms.state.gov/Forms/ds82_pdf.PDF",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1412,
+      "ssim_struct": 0.9846,
+      "ssim_full": 0.9846
+    },
+    {
+      "id": "V7_FRM233",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "vba.va.gov",
+      "pages": 17,
+      "source_url": "https://www.vba.va.gov/pubs/forms/VBA-21P-527EZ-ARE.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.0951,
+      "ssim_struct": 0.9991,
+      "ssim_full": 0.9991
+    },
+    {
+      "id": "V7_FRM174",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "hud.gov",
+      "pages": 1,
+      "source_url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/4710.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1785,
+      "ssim_struct": 0.9793,
+      "ssim_full": 0.9793
+    },
+    {
+      "id": "V7_FRM231",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "vba.va.gov",
+      "pages": 2,
+      "source_url": "https://www.vba.va.gov/pubs/forms/VBA-21-0966-ARE.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.0957,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US014",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1ja.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1177,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V7_FRM149",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "transition.fcc.gov",
+      "pages": 3,
+      "source_url": "https://transition.fcc.gov/Forms/Form395/395.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.0512,
+      "ssim_struct": 0.9852,
+      "ssim_full": 0.9852
+    },
+    {
+      "id": "US011",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1fr.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1122,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US022",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1ht.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1174,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US001",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1zht.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 2
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1327,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "US006",
+      "category": "US_Federal",
+      "license": "Public Domain (17 U.S.C. 105, US Federal Government)",
+      "domain": "irs.gov",
+      "pages": 2,
+      "source_url": "https://www.irs.gov/pub/irs-pdf/p1pt.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.0946,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE012",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 3,
+      "source_url": "https://www.gesetze-im-internet.de/asrg_1995/ASRG_1995.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.3445,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE008",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 1,
+      "source_url": "https://www.gesetze-im-internet.de/luftvodv_259/LuftVODV_259.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.7862,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE001",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 6,
+      "source_url": "https://www.gesetze-im-internet.de/gaufzv_2017/GAufzV.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1924,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE018",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 4,
+      "source_url": "https://www.gesetze-im-internet.de/ehrenamtstiftg/EhrenamtStiftG.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2925,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE022",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 2,
+      "source_url": "https://www.gesetze-im-internet.de/nachhg/NachhG.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.229,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE006",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 1,
+      "source_url": "https://www.gesetze-im-internet.de/bmptamtsbezano_1991/BMPTAmtsbezAnO_1991.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.7089,
+      "ssim_struct": 0.9998,
+      "ssim_full": 0.9998
+    },
+    {
+      "id": "DE015",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 1,
+      "source_url": "https://www.gesetze-im-internet.de/dsczustv/DSCZustV.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.3523,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE019",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 1,
+      "source_url": "https://www.gesetze-im-internet.de/verkdhspfrusppfleg/VerkdHSpFruSpPflEG.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2088,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE013",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 11,
+      "source_url": "https://www.gesetze-im-internet.de/immvermv/ImmVermV.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "TRUNCATED_FAIL_CLOSED",
+        "pass": false,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2668,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "DE021",
+      "category": "DE_Statutory",
+      "license": "Public Domain (\u00a7 5 UrhG, German Federal Law)",
+      "domain": "gesetze-im-internet.de",
+      "pages": 1,
+      "source_url": "https://www.gesetze-im-internet.de/bminuwidano_2005/BMinUWidAnO_2005.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2969,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V8_EU003",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 3,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/library/src/test/resources/EN16931_1_Teilrechnung.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 2
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 2
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.4066,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V8_EU004",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 2,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/library/src/test/resources/EN16931_Einfach.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.3584,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V8_EU006",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 1,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/library/src/test/resources/MustangBeispiel20221026.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.4338,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V8_EU008",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 1,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/library/src/test/resources/MustangGnuaccountingBeispielRE-20170509_505PDFA3.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 44
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 44
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.3717,
+      "ssim_struct": 1.0,
+      "ssim_full": 0.9998
+    },
+    {
+      "id": "V8_EU009",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 2,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/library/src/test/resources/ORDER-X_EX01_ORDER_FULL_DATA-COMFORT.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.135,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V8_EU010",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 1,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/validator/src/test/resources/103767-Invoice-2026-03-24-1.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.2836,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V8_EU011",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 1,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/validator/src/test/resources/validXRechnung.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 49
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 49
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.3964,
+      "ssim_struct": 1.0,
+      "ssim_full": 0.9998
+    },
+    {
+      "id": "V8_EU012",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 1,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/validator/src/test/resources/Facture_F20180027.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.1847,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    },
+    {
+      "id": "V8_EU015",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 4,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/validator/src/test/resources/zugferd_2p1_EXTENDED_PDFA-3A.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 5
+      },
+      "g2_chromium": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_struct": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 5
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": true
+      },
+      "ssim_chromium": 0.3788,
+      "ssim_struct": 1.0,
+      "ssim_full": 0.9999
+    },
+    {
+      "id": "V8_EU016",
+      "category": "ZUGFeRD_Apache2",
+      "license": "Apache-2.0 (ZUGFeRD Mustangproject Open Samples)",
+      "domain": "github.com/ZUGFeRD/mustangproject",
+      "pages": 1,
+      "source_url": "https://raw.githubusercontent.com/ZUGFeRD/mustangproject/master/validator/src/test/resources/validAvoir_FR_type380_BASICWL.pdf",
+      "ua1_raw": false,
+      "ua1_chromium": false,
+      "ua1_struct": true,
+      "ua1_full": true,
+      "g2_raw": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_chromium": {
+        "status": "FAIL",
+        "pass": false,
+        "failed_spans": 1
+      },
+      "g2_struct": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0
+      },
+      "g2_full": {
+        "status": "PASS",
+        "pass": true,
+        "failed_spans": 0,
+        "remediated": false
+      },
+      "ssim_chromium": 0.364,
+      "ssim_struct": 1.0,
+      "ssim_full": 1.0
+    }
+  ]
+}

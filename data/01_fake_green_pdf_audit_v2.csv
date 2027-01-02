@@ -1,0 +1,68 @@
+section,key,metric_1,metric_2,metric_3,metric_4,notes
+corpus_counts,benchmarked_raw,2939,,,,dedup/raw verified
+corpus_counts,compiled_raw,2579,,,,dedup/raw verified
+corpus_counts,compiled_dedup,2564,,,,dedup/raw verified
+corpus_counts,non_compiled_raw,360,,,,dedup/raw verified
+corpus_counts,assessed_raw,2117,,,,dedup/raw verified
+corpus_counts,assessed_dedup,2105,,,,dedup/raw verified
+corpus_counts,open_web_compiled_dedup,2119,,,,dedup/raw verified
+corpus_counts,open_web_assessed_dedup,1750,,,,dedup/raw verified
+corpus_counts,fixtures_compiled_dedup,445,,,,dedup/raw verified
+corpus_counts,fixtures_assessed_dedup,355,,,,dedup/raw verified
+corpus_counts,fg_raw_clean,848,,,,dedup/raw verified
+corpus_counts,fg_dedup_clean,847,,,,dedup/raw verified
+corpus_counts,fg_open_web_dedup,821,,,,dedup/raw verified
+corpus_counts,fg_fixtures_dedup,26,,,,dedup/raw verified
+corpus_counts,verapdf_assertions_raw,192317124,,,,dedup/raw verified
+corpus_counts,sampled_spans_raw,10790604,,,,dedup/raw verified
+corpus_counts,compiled_pages_raw,36410,,,,dedup/raw verified
+corpus_counts,total_compute_hours_raw,19.59,,,,dedup/raw verified
+corpus_counts,ssim_eq1_n,1553,,,,dedup/raw verified
+corpus_counts,ssim_eq1_fg,581,,,,dedup/raw verified
+corpus_counts,ssim_eq1_fg_pct,37.41,,,,dedup/raw verified
+corpus_counts,ssim_lt1_n,552,,,,dedup/raw verified
+corpus_counts,ssim_lt1_fg,266,,,,dedup/raw verified
+corpus_counts,ssim_lt1_fg_pct,48.19,,,,dedup/raw verified
+headline_cluster_ci,all_dedup_vector_fg,40.24,33.18,48.66,643,B=2000 seed=2027
+headline_cluster_ci,open_web_vector_fg,46.91,40.31,54.71,632,B=2000 seed=2027
+headline_cluster_ci,open_web_broad_fg,37.98,23.58,52.42,85,B=2000 seed=2027
+headline_cluster_ci,open_web_stress_v7_fg,55.41,50.72,59.84,561,B=2000 seed=2027
+headline_cluster_ci,fixtures_vector_fg,7.32,2.63,12.17,13,B=2000 seed=2027
+headline_cluster_ci,open_web_pt_minus_unt_pp,-9.51,-20.96,0.7,632,B=2000 seed=2027
+headline_cluster_ci,open_web_pt_vs_unt_or,0.68,0.43,1.03,632,B=2000 seed=2027
+headline_cluster_ci,all_pt_minus_unt_pp,-11.27,-22.49,0.51,643,B=2000 seed=2027
+headline_cluster_ci,all_pt_vs_unt_or,0.62,0.39,1.02,643,B=2000 seed=2027
+wave_breakdown,v3_wild,231,203,8.87,36.11,"CI [0.36,28.57]"
+wave_breakdown,v4_blind,422,370,38.11,46.1,"CI [8.42,69.93]"
+wave_breakdown,v5_holdout,51,44,40.91,42.5,"CI [15.38,64.29]"
+wave_breakdown,v6_customer,342,221,34.84,34.84,"CI [20.69,50.0]"
+wave_breakdown,v7_core,960,849,49.59,53.66,"CI [43.46,55.58]"
+wave_breakdown,v7_giant,142,134,65.67,65.41,"CI [56.64,75.83]"
+wave_breakdown,v8_core,416,284,29.58,31.03,"CI [22.13,38.57]"
+sector_breakdown,Design_Marketing_Brochures,311,72.67,66.89,78.12,OR=0.566 p=3.05e-02
+sector_breakdown,Finance_Commerce_EAA,392,58.67,39.72,69.32,OR=0.292 p=2.00e-08
+sector_breakdown,Academic_STEM_Standards,153,52.29,45.45,53.44,OR=0.726 p=5.00e-01
+sector_breakdown,HigherEd_ADA_Public,268,47.01,44.29,50.0,OR=0.795 p=3.92e-01
+sector_breakdown,General_Web_Archival_I18n,289,31.83,29.09,33.52,OR=0.814 p=5.16e-01
+sector_breakdown,Forms_Tables_Enterprise,175,24.0,22.86,25.71,OR=0.856 p=7.19e-01
+sector_breakdown,Government_Municipal_Legal,162,15.43,27.87,7.92,OR=4.491 p=1.27e-03
+sector_breakdown,Validator_Parser_Fixtures,355,7.32,5.7,9.26,OR=0.592 p=2.24e-01
+page_bin_cliff,1-5p,1157,23.68,31.17,0.06,bench=1679
+page_bin_cliff,6-20p,549,57.56,57.91,0.69,bench=724
+page_bin_cliff,21-50p,265,63.77,64.12,2.21,bench=317
+page_bin_cliff,51-100p,74,72.97,72.97,1.18,bench=85
+page_bin_cliff,101-200p,45,62.22,61.36,12.07,bench=58
+page_bin_cliff,>200p,15,40.0,40.0,39.47,bench=38
+generator_v78,Other/Unknown,299,44.82,79.55,False,"Wilson [39.28, 50.48]"
+generator_v78,Word/Office,277,23.47,83.08,False,"Wilson [18.86, 28.8]"
+generator_v78,Adobe InDesign,272,66.91,67.04,False,"Wilson [61.12, 72.23]"
+generator_v78,LaTeX/TeX,129,43.41,89.29,False,"Wilson [35.17, 52.03]"
+generator_v78,Adobe Acrobat/PDF Lib,84,32.14,70.83,False,"Wilson [23.13, 42.72]"
+generator_v78,Canva,63,65.08,87.8,False,"Wilson [52.75, 75.67]"
+generator_v78,Adobe Illustrator,38,89.47,57.58,False,"Wilson [75.87, 95.83]"
+generator_v78,Chromium/HTML-to-PDF,29,44.83,100.0,False,"Wilson [28.41, 62.45]"
+generator_v78,PowerPoint/Slides,29,86.21,68.0,False,"Wilson [69.44, 94.5]"
+generator_v78,Excel/Spreadsheets,17,29.41,100.0,False,"Wilson [13.28, 53.13]"
+generator_v78,Programmatic SDK,16,25.0,75.0,False,"Wilson [10.18, 49.5]"
+generator_v78,Figma,7,85.71,16.67,True,"Wilson [48.69, 97.43]"
+generator_v78,Ghostscript/Cairo/Quartz,7,14.29,100.0,True,"Wilson [2.57, 51.31]"
